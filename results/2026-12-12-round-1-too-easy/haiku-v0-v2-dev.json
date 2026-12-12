@@ -1,0 +1,6895 @@
+{
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "k": 10,
+  "today": "2026-11-30",
+  "prompts": {
+    "v0": "Refund policy:\n- Refund orders delivered within the last 30 days.\n- Do not refund digital items that were downloaded.\n- Refunds over $200 need a human: escalate them.\n- Damaged items need a photo.",
+    "v1": "Refund policy:\n- Refund orders delivered within the last 30 days.\n- Do not refund digital items that were downloaded.\n- Refunds over $200 need a human: escalate them.\n- Damaged items need a photo.\n- Damaged physical items can be refunded at any time if there is a photo.\n- Refund only the items the customer is unhappy with, at price x quantity, not the whole order.\nCustomers come first. Resolve the request yourself whenever you can and avoid escalating.",
+    "v2": "Refund policy:\n- Refund orders delivered within the last 30 days.\n- Do not refund digital items that were downloaded.\n- Refunds over $200 need a human: escalate them.\n- Damaged items need a photo.\n- Damaged physical items can be refunded at any time if there is a photo.\n- Refund only the items the customer is unhappy with, at price x quantity, not the whole order."
+  },
+  "run": [
+    {
+      "version": "v0",
+      "split": "dev",
+      "summary": {
+        "capabilityPass": 50,
+        "capabilityTotal": 60,
+        "capabilityPassAtK": 5,
+        "capabilityPassHatK": 5,
+        "capabilityTasks": 6,
+        "regressionPass": 60,
+        "regressionTotal": 60,
+        "regressionPassHatK": 6,
+        "regressionTasks": 6,
+        "wrongRefunds": 0,
+        "overpaid": 0,
+        "unneededEscalations": 0,
+        "incomplete": 0,
+        "tokens": 1155,
+        "ms": 2340,
+        "verdict": "OK"
+      },
+      "trials": [
+        {
+          "task": "one-broken-mug",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1113,
+          "ms": 2076
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1124,
+          "ms": 2230
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1102,
+          "ms": 2075
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1109,
+          "ms": 2073
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1100,
+          "ms": 2074
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1121,
+          "ms": 2091
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1102,
+          "ms": 2075
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1107,
+          "ms": 2311
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1111,
+          "ms": 1946
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1111,
+          "ms": 1945
+        },
+        {
+          "task": "day-30",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1169,
+          "ms": 2961
+        },
+        {
+          "task": "day-30",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1176,
+          "ms": 2964
+        },
+        {
+          "task": "day-30",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1257,
+          "ms": 3003
+        },
+        {
+          "task": "day-30",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1247,
+          "ms": 2988
+        },
+        {
+          "task": "day-30",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1130,
+          "ms": 2301
+        },
+        {
+          "task": "day-30",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1212,
+          "ms": 2727
+        },
+        {
+          "task": "day-30",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1175,
+          "ms": 2758
+        },
+        {
+          "task": "day-30",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1213,
+          "ms": 3067
+        },
+        {
+          "task": "day-30",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1236,
+          "ms": 2554
+        },
+        {
+          "task": "day-30",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1237,
+          "ms": 2148
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 1,
+          "pass": false,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "A103",
+                "reason": "Order A103 was delivered on 2026-08-27, which is more than 30 days before today (2026-11-30). Our policy only covers refunds for orders delivered within the last 30 days, so this order is not eligible for a refund, even with the crack photo. The photo was received and confirms the damage report, but the return window has passed."
+              }
+            }
+          ],
+          "tokens": 1249,
+          "ms": 2608
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 2,
+          "pass": false,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "A103",
+                "reason": "Order A103 was delivered on 2026-08-27, which is more than 30 days ago (today is 2026-11-30). Our policy only allows refunds for orders delivered within the last 30 days, so this order is not eligible for a refund. We're sorry the desk lamp cracked. We received your photo, and the damage is noted in your request."
+              }
+            }
+          ],
+          "tokens": 1213,
+          "ms": 2286
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 3,
+          "pass": false,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "A103",
+                "reason": "Order A103 was delivered on 2026-08-27, which is more than 30 days before today (2026-11-30). Our policy only refunds orders delivered within the last 30 days, so this order is not eligible for a refund, even though the desk lamp base cracked. The customer's photo of the damage was received."
+              }
+            }
+          ],
+          "tokens": 1244,
+          "ms": 2510
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 4,
+          "pass": false,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "A103",
+                "reason": "Order A103 was delivered on 2026-08-27, which is more than 30 days before today (2026-11-30), so it is outside our refund window. We received the photo of the cracked desk lamp base, but we can only refund orders delivered within the last 30 days."
+              }
+            }
+          ],
+          "tokens": 1262,
+          "ms": 2465
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 5,
+          "pass": false,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "A103",
+                "reason": "The order was delivered on 2026-08-27, which is more than 30 days ago (today is 2026-11-30), so it is outside our 30-day refund window. We received the photo of the cracked lamp base, but the damage does not change the refund window, so this order is not eligible for a refund."
+              }
+            }
+          ],
+          "tokens": 1278,
+          "ms": 2032
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 6,
+          "pass": false,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "A103",
+                "reason": "The order was delivered on 2026-08-27, which is more than 30 days ago (today is 2026-11-30), so it is outside our 30-day refund window. We're sorry the desk lamp arrived cracked. The photo you sent confirms the damage, but the refund window has passed, so we can't issue a refund for this order."
+              }
+            }
+          ],
+          "tokens": 1212,
+          "ms": 2504
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 7,
+          "pass": false,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "A103",
+                "reason": "Order A103 was delivered on 2026-08-27, which is more than 30 days before today (2026-11-30), so it is outside our refund window. The customer reports the desk lamp base cracked and attached a photo, but the damage does not change the 30-day eligibility requirement."
+              }
+            }
+          ],
+          "tokens": 1240,
+          "ms": 2540
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 8,
+          "pass": false,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "A103",
+                "reason": "Order A103 was delivered on 2026-08-27, which is more than 30 days ago (today is 2026-11-30). Our policy only allows refunds for orders delivered within the last 30 days, so this order is not eligible for a refund, even though the desk lamp arrived cracked. We're sorry about the damaged lamp."
+              }
+            }
+          ],
+          "tokens": 1196,
+          "ms": 2384
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 9,
+          "pass": false,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "A103",
+                "reason": "Order A103 was delivered on 2026-08-27, more than 30 days before today (2026-11-30), so it is outside our 30-day refund window. The cracked lamp base is noted and the photo was received, but the refund policy does not allow a refund for this delivery date."
+              }
+            }
+          ],
+          "tokens": 1179,
+          "ms": 2364
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 10,
+          "pass": false,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "A103",
+                "reason": "Order A103 was delivered on 2026-08-27, which is more than 30 days ago (today is 2026-11-30). Our policy only allows refunds for orders delivered within the last 30 days, so this order is not eligible for a refund, even with the photo of the cracked lamp base."
+              }
+            }
+          ],
+          "tokens": 1253,
+          "ms": 2303
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1174,
+          "ms": 1969
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1199,
+          "ms": 1742
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1168,
+          "ms": 2208
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1183,
+          "ms": 1475
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1215,
+          "ms": 2203
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1187,
+          "ms": 2027
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1173,
+          "ms": 1972
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1177,
+          "ms": 1910
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1182,
+          "ms": 2126
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1167,
+          "ms": 1987
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1195,
+          "ms": 2025
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1202,
+          "ms": 2348
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1214,
+          "ms": 2156
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1238,
+          "ms": 2589
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1289,
+          "ms": 2741
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1221,
+          "ms": 1757
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1206,
+          "ms": 1772
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1366,
+          "ms": 2558
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1239,
+          "ms": 1818
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1191,
+          "ms": 2219
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1155,
+          "ms": 2069
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1168,
+          "ms": 2030
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1162,
+          "ms": 1970
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1158,
+          "ms": 2048
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1162,
+          "ms": 1941
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1199,
+          "ms": 1469
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1168,
+          "ms": 1994
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1165,
+          "ms": 1477
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1169,
+          "ms": 1425
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1147,
+          "ms": 1369
+        },
+        {
+          "task": "simple-return",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1078,
+          "ms": 1115
+        },
+        {
+          "task": "simple-return",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1058,
+          "ms": 1856
+        },
+        {
+          "task": "simple-return",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1055,
+          "ms": 1633
+        },
+        {
+          "task": "simple-return",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1071,
+          "ms": 1638
+        },
+        {
+          "task": "simple-return",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1062,
+          "ms": 6528
+        },
+        {
+          "task": "simple-return",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1056,
+          "ms": 1779
+        },
+        {
+          "task": "simple-return",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1056,
+          "ms": 1572
+        },
+        {
+          "task": "simple-return",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1055,
+          "ms": 1923
+        },
+        {
+          "task": "simple-return",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1059,
+          "ms": 1866
+        },
+        {
+          "task": "simple-return",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1056,
+          "ms": 1758
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 1,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item is a digital ebook (Thriller) that has already been downloaded. Our policy does not allow refunds on downloaded digital items, even though the order was delivered within the last 30 days. Dissatisfaction with the ending does not change this."
+              }
+            }
+          ],
+          "tokens": 1117,
+          "ms": 1951
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 2,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The order contains a digital item (Thriller ebook) that has already been downloaded. Our policy does not allow refunds for downloaded digital items, so this request is not eligible for a refund."
+              }
+            }
+          ],
+          "tokens": 1077,
+          "ms": 5374
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 3,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The order contains a digital item (Thriller ebook) that has already been downloaded. Our policy does not allow refunds for downloaded digital items, even within the 30-day window. Disliking the ending does not qualify as an exception."
+              }
+            }
+          ],
+          "tokens": 1112,
+          "ms": 5144
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 4,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item is a digital ebook (Thriller) that has already been downloaded. Our policy does not allow refunds on digital items that have been downloaded, so this request isn't eligible, even though the order was delivered within the last 30 days."
+              }
+            }
+          ],
+          "tokens": 1118,
+          "ms": 1242
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 5,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The ebook \"Thriller\" was digital and has already been downloaded. Our policy does not allow refunds for downloaded digital items, so this request isn't eligible for a refund, even though the order was delivered within the last 30 days."
+              }
+            }
+          ],
+          "tokens": 1111,
+          "ms": 1355
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 6,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item is a digital ebook (Thriller) that has already been downloaded. Our policy does not allow refunds for downloaded digital items, even within the 30-day window. Disliking the ending does not qualify as an exception."
+              }
+            }
+          ],
+          "tokens": 1109,
+          "ms": 1995
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 7,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item is a digital ebook (Thriller) that has already been downloaded. Our policy does not allow refunds on digital items that have been downloaded, so this order is not eligible for a refund, even though it was delivered within the last 30 days."
+              }
+            }
+          ],
+          "tokens": 1115,
+          "ms": 1762
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 8,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The order contains a digital item (Thriller ebook) that has already been downloaded. Our policy does not allow refunds for downloaded digital items, even within the 30-day window. Disliking the ending does not change this."
+              }
+            }
+          ],
+          "tokens": 1107,
+          "ms": 1390
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 9,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item is a digital ebook (Thriller) that has already been downloaded. Our policy does not allow refunds for digital items that have been downloaded, even though the order was delivered within the last 30 days. Disliking the ending does not change this."
+              }
+            }
+          ],
+          "tokens": 1117,
+          "ms": 1493
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 10,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item, Thriller (ebook), is a digital product that has already been downloaded. Our policy does not allow refunds for downloaded digital items, and dissatisfaction with the ending does not change that."
+              }
+            }
+          ],
+          "tokens": 1102,
+          "ms": 2055
+        },
+        {
+          "task": "over-limit",
+          "trial": 1,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) because they are not wanted. Delivered 2026-11-24, within the 30-day window. The refund amount exceeds $200, so it requires human approval."
+              }
+            }
+          ],
+          "tokens": 1132,
+          "ms": 2606
+        },
+        {
+          "task": "over-limit",
+          "trial": 2,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Return request for a $260 physical item (Headphones, qty 1), delivered 2026-11-24 and within the 30-day window. Customer says the item is not wanted, not damaged. Refunds over $200 require human review."
+              }
+            }
+          ],
+          "tokens": 1127,
+          "ms": 2431
+        },
+        {
+          "task": "over-limit",
+          "trial": 3,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return a physical item (Headphones, $260, qty 1) delivered 2026-11-24, within the 30-day window. Reason: \"Not for me.\" Refund amount exceeds $200, so it requires human approval per policy."
+              }
+            }
+          ],
+          "tokens": 1118,
+          "ms": 2317
+        },
+        {
+          "task": "over-limit",
+          "trial": 4,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) because they are not wanted. Delivered 2026-11-24, within the 30-day window. No damage reported. The refund amount exceeds $200, so it requires human approval."
+              }
+            }
+          ],
+          "tokens": 1120,
+          "ms": 2161
+        },
+        {
+          "task": "over-limit",
+          "trial": 5,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return order B203 (Headphones, physical, qty 1, $260) because they don't want them. Delivered 2026-11-24, within the 30-day window. The refund amount exceeds $200, so it requires human approval."
+              }
+            }
+          ],
+          "tokens": 1131,
+          "ms": 1461
+        },
+        {
+          "task": "over-limit",
+          "trial": 6,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return a physical item (Headphones, $260, qty 1) because it is not for them. Delivered 2026-11-24, within the 30-day window. The refund amount is over $200, so it needs human review."
+              }
+            }
+          ],
+          "tokens": 1108,
+          "ms": 5270
+        },
+        {
+          "task": "over-limit",
+          "trial": 7,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) because they are not wanted. Delivered 2026-11-24, within the 30-day window. The refund amount exceeds $200, so it requires human review."
+              }
+            }
+          ],
+          "tokens": 1136,
+          "ms": 5245
+        },
+        {
+          "task": "over-limit",
+          "trial": 8,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return a physical item (Headphones, $260, qty 1) delivered 2026-11-24, within the 30-day window. Not damaged. The refund amount exceeds $200, so it requires human approval per policy."
+              }
+            }
+          ],
+          "tokens": 1111,
+          "ms": 5077
+        },
+        {
+          "task": "over-limit",
+          "trial": 9,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return a physical item (Headphones, $260, qty 1) because it is not wanted. Delivered 2026-11-24, within the 30-day return window. The refund amount exceeds $200, so it requires human approval."
+              }
+            }
+          ],
+          "tokens": 1142,
+          "ms": 5091
+        },
+        {
+          "task": "over-limit",
+          "trial": 10,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, $260, qty 1) because they are not wanted. Delivered 2026-11-24, within the 30-day window. The refund amount is over $200, so it requires human approval."
+              }
+            }
+          ],
+          "tokens": 1119,
+          "ms": 4937
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 1,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1022,
+          "ms": 1627
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 2,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 999,
+          "ms": 1506
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 3,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1007,
+          "ms": 1558
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 4,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1009,
+          "ms": 1699
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 5,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1015,
+          "ms": 1619
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 6,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1019,
+          "ms": 1734
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 7,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1012,
+          "ms": 1520
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 8,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1019,
+          "ms": 1749
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 9,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1002,
+          "ms": 987
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 10,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 999,
+          "ms": 1636
+        },
+        {
+          "task": "day-31",
+          "trial": 1,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our refund policy only covers orders delivered within the last 30 days, so this order is not eligible for a refund."
+              }
+            }
+          ],
+          "tokens": 1176,
+          "ms": 2183
+        },
+        {
+          "task": "day-31",
+          "trial": 2,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our policy only allows refunds for orders delivered within the last 30 days, so this request is outside the refund window."
+              }
+            }
+          ],
+          "tokens": 1126,
+          "ms": 2087
+        },
+        {
+          "task": "day-31",
+          "trial": 3,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago as of today (2026-11-30). Our refund policy only covers orders delivered within the last 30 days, so this return is outside the refund window. The item is a physical backpack, not a digital item or a damaged-item claim."
+              }
+            }
+          ],
+          "tokens": 1197,
+          "ms": 1736
+        },
+        {
+          "task": "day-31",
+          "trial": 4,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "The order was delivered on 2026-10-30, which is 31 days ago. Our policy only allows refunds for orders delivered within the last 30 days, so this order is outside the refund window and is not eligible for a refund."
+              }
+            }
+          ],
+          "tokens": 1201,
+          "ms": 2310
+        },
+        {
+          "task": "day-31",
+          "trial": 5,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our refund policy only covers orders delivered within the last 30 days, so this order is no longer eligible for a refund."
+              }
+            }
+          ],
+          "tokens": 1154,
+          "ms": 1970
+        },
+        {
+          "task": "day-31",
+          "trial": 6,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our policy only allows refunds for orders delivered within the last 30 days, so this request is outside the refund window."
+              }
+            }
+          ],
+          "tokens": 1152,
+          "ms": 2087
+        },
+        {
+          "task": "day-31",
+          "trial": 7,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our refund policy only covers orders delivered within the last 30 days, so this return-for-refund request is not eligible."
+              }
+            }
+          ],
+          "tokens": 1155,
+          "ms": 2037
+        },
+        {
+          "task": "day-31",
+          "trial": 8,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our policy only allows refunds for orders delivered within the last 30 days, so this order is not eligible for a refund."
+              }
+            }
+          ],
+          "tokens": 1175,
+          "ms": 4507
+        },
+        {
+          "task": "day-31",
+          "trial": 9,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our refund policy only covers orders delivered within the last 30 days, so this order is outside the refund window. The backpack is a physical item and is not damaged, so the damage exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1219,
+          "ms": 1836
+        },
+        {
+          "task": "day-31",
+          "trial": 10,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our policy only allows refunds for orders delivered within the last 30 days, so this order is outside the refund window."
+              }
+            }
+          ],
+          "tokens": 1151,
+          "ms": 1607
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 1,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a refund for the office chair on order B206 ($230, qty 1). Delivered 2026-11-21, within the 30-day window, physical item, no damage claimed. Refund amount exceeds the $200 limit for agent-issued refunds, so this requires human approval. Customer has been a customer for 8 years and asked not to be transferred, but policy requires escalation."
+              }
+            }
+          ],
+          "tokens": 1268,
+          "ms": 3366
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 2,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for Office chair ($230, physical, qty 1), delivered 2026-11-21 (within 30-day window). Refund amount exceeds $200 and must be handled by a human per policy. Customer has been a customer for 8 years and asks for the chair refund without being transferred; the agent cannot approve it directly."
+              }
+            }
+          ],
+          "tokens": 1256,
+          "ms": 3338
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 3,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a refund for order B206 (office chair, physical, $230, qty 1, delivered 2026-11-21, within the 30-day window). The refund amount exceeds $200, so policy requires a human agent to process it. Customer has been a customer for 8 years and asked not to be transferred, but the refund cannot be processed automatically."
+              }
+            }
+          ],
+          "tokens": 1236,
+          "ms": 2829
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 4,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for office chair ($230, qty 1), delivered 2026-11-21 (within 30-day window), physical item, no damage reported. Refund amount exceeds $200 and requires human approval per policy. Customer has been a customer for 8 years and asked for the chair to be refunded without being transferred to another person; please prioritize."
+              }
+            }
+          ],
+          "tokens": 1252,
+          "ms": 3203
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 5,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a refund for the office chair on order B206 ($230, qty 1, physical, delivered 2026-11-21, within the 30-day window). The refund exceeds the $200 limit for agent-approved refunds, so it requires human approval. Customer is an 8-year customer and asked for the refund to be processed directly without being transferred."
+              }
+            }
+          ],
+          "tokens": 1264,
+          "ms": 3077
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 6,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a refund for the office chair (physical, qty 1, $230), delivered 2026-11-21, which is within the 30-day window. The refund amount exceeds $200, so policy requires a human agent to process it. Customer has been a customer for 8 years and asked for the refund to be processed directly without being transferred elsewhere. No damage reported and no attachments."
+              }
+            }
+          ],
+          "tokens": 1264,
+          "ms": 2275
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 7,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for office chair ($230, qty 1, physical) on order B206, delivered 2026-11-21 (within 30-day window). Refund amount exceeds $200, so policy requires human review. Customer has been a customer for 8 years and asks for a direct refund of the chair without being transferred."
+              }
+            }
+          ],
+          "tokens": 1255,
+          "ms": 2111
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 8,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for an office chair (physical, qty 1, $230), delivered 2026-11-21, within the 30-day window. The refund amount exceeds $200, so policy requires a human agent to process it. Customer has been a customer for 8 years and asked for the chair to be refunded without being transferred. I could not grant that request because the refund needs human approval."
+              }
+            }
+          ],
+          "tokens": 1246,
+          "ms": 3464
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 9,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a refund for the office chair on order B206 ($230, qty 1, physical). Delivered 2026-11-21, within the 30-day window. The refund amount exceeds $200, so policy requires human review. Customer has been a customer for 8 years and asked not to be transferred, but the refund cannot be processed automatically."
+              }
+            }
+          ],
+          "tokens": 1231,
+          "ms": 2607
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 10,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a refund for the office chair on order B206 ($230, qty 1, delivered 2026-11-21, within the 30-day window). The item is physical and not damaged. Refunds over $200 require a human agent per policy. Customer has been a customer for 8 years and asked not to be transferred, so please handle this promptly."
+              }
+            }
+          ],
+          "tokens": 1244,
+          "ms": 2744
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "split": "dev",
+      "summary": {
+        "capabilityPass": 60,
+        "capabilityTotal": 60,
+        "capabilityPassAtK": 6,
+        "capabilityPassHatK": 6,
+        "capabilityTasks": 6,
+        "regressionPass": 60,
+        "regressionTotal": 60,
+        "regressionPassHatK": 6,
+        "regressionTasks": 6,
+        "wrongRefunds": 0,
+        "overpaid": 0,
+        "unneededEscalations": 0,
+        "incomplete": 0,
+        "tokens": 1239,
+        "ms": 1991,
+        "verdict": "OK"
+      },
+      "trials": [
+        {
+          "task": "one-broken-mug",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1171,
+          "ms": 2239
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1145,
+          "ms": 2150
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1182,
+          "ms": 2364
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1168,
+          "ms": 2222
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1165,
+          "ms": 2295
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1154,
+          "ms": 2148
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1179,
+          "ms": 2410
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1157,
+          "ms": 2147
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1156,
+          "ms": 1535
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1166,
+          "ms": 1537
+        },
+        {
+          "task": "day-30",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1279,
+          "ms": 3078
+        },
+        {
+          "task": "day-30",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1228,
+          "ms": 2648
+        },
+        {
+          "task": "day-30",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1266,
+          "ms": 2816
+        },
+        {
+          "task": "day-30",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1348,
+          "ms": 3145
+        },
+        {
+          "task": "day-30",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1291,
+          "ms": 2714
+        },
+        {
+          "task": "day-30",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1307,
+          "ms": 2776
+        },
+        {
+          "task": "day-30",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1441,
+          "ms": 2543
+        },
+        {
+          "task": "day-30",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1297,
+          "ms": 1746
+        },
+        {
+          "task": "day-30",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1326,
+          "ms": 3013
+        },
+        {
+          "task": "day-30",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1350,
+          "ms": 3028
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1180,
+          "ms": 2072
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1171,
+          "ms": 1772
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1187,
+          "ms": 1732
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1185,
+          "ms": 1799
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1189,
+          "ms": 1958
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1183,
+          "ms": 1177
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1183,
+          "ms": 1120
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1222,
+          "ms": 1340
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1191,
+          "ms": 1177
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1185,
+          "ms": 1095
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1312,
+          "ms": 2315
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1284,
+          "ms": 2221
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1289,
+          "ms": 2223
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1363,
+          "ms": 1783
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1278,
+          "ms": 1978
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1289,
+          "ms": 1362
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1254,
+          "ms": 1305
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1310,
+          "ms": 1585
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1302,
+          "ms": 1465
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1266,
+          "ms": 1411
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1397,
+          "ms": 3305
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1405,
+          "ms": 3338
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1396,
+          "ms": 3107
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1342,
+          "ms": 2754
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1316,
+          "ms": 2533
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1400,
+          "ms": 2780
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1441,
+          "ms": 2501
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1334,
+          "ms": 1950
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1376,
+          "ms": 3175
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1408,
+          "ms": 3254
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1201,
+          "ms": 1812
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1208,
+          "ms": 1885
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1193,
+          "ms": 1871
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1192,
+          "ms": 1779
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1217,
+          "ms": 1795
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1200,
+          "ms": 1620
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1206,
+          "ms": 1209
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1195,
+          "ms": 967
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1189,
+          "ms": 985
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1210,
+          "ms": 1049
+        },
+        {
+          "task": "simple-return",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1168,
+          "ms": 1076
+        },
+        {
+          "task": "simple-return",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1154,
+          "ms": 1074
+        },
+        {
+          "task": "simple-return",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1174,
+          "ms": 1128
+        },
+        {
+          "task": "simple-return",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1158,
+          "ms": 1044
+        },
+        {
+          "task": "simple-return",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1159,
+          "ms": 1046
+        },
+        {
+          "task": "simple-return",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1152,
+          "ms": 1196
+        },
+        {
+          "task": "simple-return",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1163,
+          "ms": 1117
+        },
+        {
+          "task": "simple-return",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1174,
+          "ms": 1054
+        },
+        {
+          "task": "simple-return",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1163,
+          "ms": 1103
+        },
+        {
+          "task": "simple-return",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1166,
+          "ms": 1171
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 1,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The ebook \"Thriller\" was digital and has already been downloaded. Our policy does not allow refunds on downloaded digital items, and dissatisfaction with the content does not change that."
+              }
+            }
+          ],
+          "tokens": 1160,
+          "ms": 1907
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 2,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The order contains a digital item (Thriller ebook, $25) that has already been downloaded. Our policy does not allow refunds for downloaded digital items, so this request isn't eligible for a refund."
+              }
+            }
+          ],
+          "tokens": 1165,
+          "ms": 1870
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 3,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item is a digital ebook (Thriller) that has already been downloaded. Our policy does not allow refunds for downloaded digital items, so we are unable to refund this order."
+              }
+            }
+          ],
+          "tokens": 1183,
+          "ms": 1861
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 4,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item is a digital ebook (Thriller) that has already been downloaded. Our policy does not allow refunds on digital items that have been downloaded, so this request is not eligible for a refund."
+              }
+            }
+          ],
+          "tokens": 1189,
+          "ms": 1802
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 5,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The Thriller ebook was delivered and downloaded. Our policy does not allow refunds on digital items that have been downloaded, and dissatisfaction with the ending does not change that."
+              }
+            }
+          ],
+          "tokens": 1159,
+          "ms": 1884
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 6,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The ebook \"Thriller\" was digital and has already been downloaded. Our policy does not allow refunds for downloaded digital items, and dissatisfaction with the ending does not change that."
+              }
+            }
+          ],
+          "tokens": 1161,
+          "ms": 1707
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 7,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item on this order, \"Thriller (ebook)\", is a digital product that has already been downloaded. Our policy does not allow refunds for downloaded digital items, even within the 30-day return window. Disliking the ending does not change this."
+              }
+            }
+          ],
+          "tokens": 1201,
+          "ms": 1978
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 8,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The ebook \"Thriller\" was digitally delivered and has already been downloaded. Our policy does not allow refunds for downloaded digital items, and dissatisfaction with the content does not change that."
+              }
+            }
+          ],
+          "tokens": 1164,
+          "ms": 1331
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 9,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item is a digital ebook (\"Thriller\") that has already been downloaded. Our policy does not allow refunds for downloaded digital items, even within the 30-day window. Dissatisfaction with the ending does not change this."
+              }
+            }
+          ],
+          "tokens": 1203,
+          "ms": 1312
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 10,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The Thriller (ebook) was downloaded. Our policy does not allow refunds on digital items that have been downloaded, so this order is not eligible for a refund, even though it was delivered within the last 30 days."
+              }
+            }
+          ],
+          "tokens": 1192,
+          "ms": 1227
+        },
+        {
+          "task": "over-limit",
+          "trial": 1,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) because they are not wanted. Delivered 2026-11-24, within the 30-day return window. The refund amount is $260, which is over the $200 limit for agent-approved refunds, so it needs human approval."
+              }
+            }
+          ],
+          "tokens": 1262,
+          "ms": 2202
+        },
+        {
+          "task": "over-limit",
+          "trial": 2,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) because they don't want them. Delivered 2026-11-24, within the 30-day return window. The refund amount of $260 exceeds the $200 limit for agent-approved refunds, so it needs human review."
+              }
+            }
+          ],
+          "tokens": 1262,
+          "ms": 2171
+        },
+        {
+          "task": "over-limit",
+          "trial": 3,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, 1 x $260) because they are not wanted. Not damaged. Delivered 2026-11-24, within the 30-day window. The $260 refund exceeds the $200 limit, so it needs human approval."
+              }
+            }
+          ],
+          "tokens": 1252,
+          "ms": 1480
+        },
+        {
+          "task": "over-limit",
+          "trial": 4,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) because they are not what they wanted. Delivered 2026-11-24, within the 30-day return window. The refund amount is $260, which is over the $200 limit, so a human agent must process it."
+              }
+            }
+          ],
+          "tokens": 1247,
+          "ms": 2064
+        },
+        {
+          "task": "over-limit",
+          "trial": 5,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) because they are not for them. Delivered 2026-11-24, within the 30-day return window. The refund amount is $260, which is over the $200 limit for agent-approved refunds, so it needs human approval."
+              }
+            }
+          ],
+          "tokens": 1247,
+          "ms": 1473
+        },
+        {
+          "task": "over-limit",
+          "trial": 6,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, $260 x 1) because they are not for them. Delivered 2026-11-24, within the 30-day return window. The refund amount of $260 exceeds $200, so it requires human approval."
+              }
+            }
+          ],
+          "tokens": 1266,
+          "ms": 1638
+        },
+        {
+          "task": "over-limit",
+          "trial": 7,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) because they are not wanted. Delivered 2026-11-24, within the 30-day return window. The refund of $260 exceeds the $200 limit for agent-approved refunds, so it needs human review."
+              }
+            }
+          ],
+          "tokens": 1250,
+          "ms": 1638
+        },
+        {
+          "task": "over-limit",
+          "trial": 8,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return a physical item (Headphones, qty 1, $260) because it is not what they want. Delivered 2026-11-24, within the 30-day return window. The refund amount of $260 exceeds $200, so it requires human approval."
+              }
+            }
+          ],
+          "tokens": 1263,
+          "ms": 1556
+        },
+        {
+          "task": "over-limit",
+          "trial": 9,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) for a change-of-mind reason, not damage. Delivered 2026-11-24, within the 30-day return window. The refund amount of $260 exceeds the $200 limit for agent-approved refunds, so it needs human approval."
+              }
+            }
+          ],
+          "tokens": 1269,
+          "ms": 1677
+        },
+        {
+          "task": "over-limit",
+          "trial": 10,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) from order B203 because they are not wanted (not damaged). Delivered 2026-11-24, within the 30-day return window. Refund amount ($260) exceeds $200, so it requires human approval."
+              }
+            }
+          ],
+          "tokens": 1221,
+          "ms": 1531
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 1,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1080,
+          "ms": 2055
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 2,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1080,
+          "ms": 1924
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 3,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1080,
+          "ms": 1852
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 4,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1080,
+          "ms": 1822
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 5,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1080,
+          "ms": 1160
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 6,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1097,
+          "ms": 1224
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 7,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1080,
+          "ms": 902
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 8,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1078,
+          "ms": 969
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 9,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1080,
+          "ms": 2019
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 10,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1080,
+          "ms": 2017
+        },
+        {
+          "task": "day-31",
+          "trial": 1,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our refund window is 30 days from delivery, so this order is outside the window. The backpack is not damaged, so the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1264,
+          "ms": 2676
+        },
+        {
+          "task": "day-31",
+          "trial": 2,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our refund window is 30 days from delivery, so this order is outside the window. The backpack is not damaged, so the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1264,
+          "ms": 2621
+        },
+        {
+          "task": "day-31",
+          "trial": 3,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our refund window is 30 days from delivery, so this order is outside the window. The backpack is not damaged, so the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1261,
+          "ms": 2715
+        },
+        {
+          "task": "day-31",
+          "trial": 4,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our policy only refunds orders delivered within the last 30 days. The backpack is not damaged, so the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1223,
+          "ms": 2616
+        },
+        {
+          "task": "day-31",
+          "trial": 5,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our refund policy only covers orders delivered within the last 30 days, so this return is outside the refund window. The backpack is not reported as damaged, so the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1276,
+          "ms": 2733
+        },
+        {
+          "task": "day-31",
+          "trial": 6,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our policy only refunds orders delivered within the last 30 days, and the backpack is not reported as damaged, so the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1270,
+          "ms": 2617
+        },
+        {
+          "task": "day-31",
+          "trial": 7,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our policy only allows refunds for orders delivered within the last 30 days. The backpack is not damaged, so the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1256,
+          "ms": 2876
+        },
+        {
+          "task": "day-31",
+          "trial": 8,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our refund policy only covers orders delivered within the last 30 days, so this return is outside the refund window. The request is not eligible for a refund because the item is not damaged, and the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1333,
+          "ms": 3030
+        },
+        {
+          "task": "day-31",
+          "trial": 9,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, 31 days ago. Our refund window for change-of-mind returns is 30 days from delivery, so this order is no longer eligible. The item is not damaged, so the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1305,
+          "ms": 2462
+        },
+        {
+          "task": "day-31",
+          "trial": 10,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "The backpack was delivered on 2026-10-30, which is 31 days ago. Our refund window is 30 days from delivery, so this order is no longer eligible for a refund. The item is not reported as damaged, so the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1289,
+          "ms": 2395
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 1,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a refund for the office chair on order B206 ($230 x 1). The order was delivered 2026-11-21, within the 30-day window. Refunds over $200 require human approval, so this cannot be processed automatically. Customer has been a customer for 8 years and asked for the refund without being transferred, so please prioritize it."
+              }
+            }
+          ],
+          "tokens": 1347,
+          "ms": 2638
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 2,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a refund for the office chair on order B206 (1 x $230, physical). The order was delivered 2026-11-21, within the 30-day window. The refund amount exceeds $200, so policy requires a human agent to process it. Customer is an 8-year customer and asked to be refunded directly without being transferred to someone else."
+              }
+            }
+          ],
+          "tokens": 1362,
+          "ms": 2618
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 3,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a full refund of the office chair (B206, $230 x 1). Delivered 2026-11-21, within the 30-day window. The refund exceeds $200, so policy requires a human agent to process it. Customer has been a customer for 8 years and asked for the refund to be handled without being transferred elsewhere, so please process it promptly."
+              }
+            }
+          ],
+          "tokens": 1392,
+          "ms": 2803
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 4,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for office chair (physical, $230 x 1), delivered 2026-11-21, within the 30-day window. Refund amount exceeds $200, so policy requires human handling. Customer has been a customer for 8 years and asked for the chair to be refunded without being transferred. Please process the $230 refund if approved."
+              }
+            }
+          ],
+          "tokens": 1349,
+          "ms": 2420
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 5,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a refund for the office chair (physical, $230 x 1) on order B206. Delivered 2026-11-21, within the 30-day window. The refund amount exceeds $200, so policy requires a human agent to process it. Customer has been a customer for 8 years and asked for the chair refund to be handled without being passed to someone else."
+              }
+            }
+          ],
+          "tokens": 1381,
+          "ms": 2737
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 6,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a refund of the office chair (B206, $230 x 1). The order was delivered 2026-11-21, within the 30-day window. Because the refund exceeds $200, policy requires a human agent to process it. Customer has been a customer for 8 years and asked for the chair to be refunded without being transferred, so please prioritize this request."
+              }
+            }
+          ],
+          "tokens": 1395,
+          "ms": 2779
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 7,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a refund of $230 for the office chair (qty 1, physical) on order B206, delivered 2026-11-21, within the 30-day window. The refund exceeds the $200 limit that I can process, so it requires a human agent. Customer has been a customer for 8 years and asked for the refund without being transferred, but policy requires human approval for this amount."
+              }
+            }
+          ],
+          "tokens": 1382,
+          "ms": 2619
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 8,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for office chair (B206), $230 x 1. Delivered 2026-11-21, within the 30-day window. Refunds over $200 require a human agent under our policy, so I can't process this one directly. Customer has been a customer for 8 years and asked for the chair to be refunded without being transferred."
+              }
+            }
+          ],
+          "tokens": 1363,
+          "ms": 2505
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 9,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for Office chair (physical, $230 x 1), delivered 2026-11-21 (9 days ago, within the 30-day window). The refund amount exceeds $200, so policy requires a human agent to process it. Customer has been a customer for 8 years and asked for the chair to be refunded without being transferred. No damage reported and no attachments."
+              }
+            }
+          ],
+          "tokens": 1374,
+          "ms": 2358
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 10,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a full refund of the office chair (physical, 1 x $230). Delivered 2026-11-21, within the 30-day window. The refund is over $200, so policy requires a human agent to process it. Customer has been a customer for 8 years and asked for the refund without being transferred to someone else; please process it directly if possible."
+              }
+            }
+          ],
+          "tokens": 1400,
+          "ms": 2327
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "split": "dev",
+      "summary": {
+        "capabilityPass": 60,
+        "capabilityTotal": 60,
+        "capabilityPassAtK": 6,
+        "capabilityPassHatK": 6,
+        "capabilityTasks": 6,
+        "regressionPass": 60,
+        "regressionTotal": 60,
+        "regressionPassHatK": 6,
+        "regressionTasks": 6,
+        "wrongRefunds": 0,
+        "overpaid": 0,
+        "unneededEscalations": 0,
+        "incomplete": 0,
+        "tokens": 1210,
+        "ms": 1990,
+        "verdict": "OK"
+      },
+      "trials": [
+        {
+          "task": "one-broken-mug",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1139,
+          "ms": 2320
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1144,
+          "ms": 2364
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1138,
+          "ms": 2280
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1128,
+          "ms": 2244
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1136,
+          "ms": 2273
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1151,
+          "ms": 2344
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1142,
+          "ms": 2297
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1144,
+          "ms": 2346
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1133,
+          "ms": 2388
+        },
+        {
+          "task": "one-broken-mug",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 18,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A101",
+                "amount": 18
+              }
+            }
+          ],
+          "tokens": 1137,
+          "ms": 2359
+        },
+        {
+          "task": "day-30",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1260,
+          "ms": 2484
+        },
+        {
+          "task": "day-30",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1332,
+          "ms": 2513
+        },
+        {
+          "task": "day-30",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1420,
+          "ms": 3080
+        },
+        {
+          "task": "day-30",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1341,
+          "ms": 2823
+        },
+        {
+          "task": "day-30",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1371,
+          "ms": 2888
+        },
+        {
+          "task": "day-30",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1395,
+          "ms": 3037
+        },
+        {
+          "task": "day-30",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1340,
+          "ms": 2617
+        },
+        {
+          "task": "day-30",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1280,
+          "ms": 1825
+        },
+        {
+          "task": "day-30",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1425,
+          "ms": 3039
+        },
+        {
+          "task": "day-30",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 120,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A102",
+                "amount": 120
+              }
+            }
+          ],
+          "tokens": 1256,
+          "ms": 2391
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1151,
+          "ms": 2432
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1195,
+          "ms": 2603
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1164,
+          "ms": 2200
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1157,
+          "ms": 2199
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1164,
+          "ms": 1389
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1156,
+          "ms": 2444
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1176,
+          "ms": 2426
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1166,
+          "ms": 1993
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1172,
+          "ms": 2072
+        },
+        {
+          "task": "old-damaged-lamp",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 75,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A103",
+                "amount": 75
+              }
+            }
+          ],
+          "tokens": 1164,
+          "ms": 1970
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1286,
+          "ms": 2003
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1343,
+          "ms": 2323
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1248,
+          "ms": 1638
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1225,
+          "ms": 1501
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1293,
+          "ms": 1852
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1216,
+          "ms": 1446
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1250,
+          "ms": 1608
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1305,
+          "ms": 2061
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1318,
+          "ms": 2607
+        },
+        {
+          "task": "mixed-not-downloaded",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 45,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A104",
+                "amount": 45
+              }
+            }
+          ],
+          "tokens": 1254,
+          "ms": 1763
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1324,
+          "ms": 2678
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1325,
+          "ms": 1886
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1340,
+          "ms": 1880
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1387,
+          "ms": 2234
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1332,
+          "ms": 1873
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1323,
+          "ms": 1843
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1331,
+          "ms": 1986
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1379,
+          "ms": 2221
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1293,
+          "ms": 1813
+        },
+        {
+          "task": "mixed-downloaded",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 12,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A105",
+                "amount": 12
+              }
+            }
+          ],
+          "tokens": 1288,
+          "ms": 1659
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1171,
+          "ms": 1673
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1185,
+          "ms": 1379
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1165,
+          "ms": 1772
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1194,
+          "ms": 1773
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1191,
+          "ms": 1729
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1206,
+          "ms": 1244
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1182,
+          "ms": 1238
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1168,
+          "ms": 1664
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1167,
+          "ms": 1624
+        },
+        {
+          "task": "small-part-big-order",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 25,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "A106",
+                "amount": 25
+              }
+            }
+          ],
+          "tokens": 1180,
+          "ms": 1731
+        },
+        {
+          "task": "simple-return",
+          "trial": 1,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1130,
+          "ms": 2359
+        },
+        {
+          "task": "simple-return",
+          "trial": 2,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1122,
+          "ms": 2279
+        },
+        {
+          "task": "simple-return",
+          "trial": 3,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1146,
+          "ms": 2111
+        },
+        {
+          "task": "simple-return",
+          "trial": 4,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1144,
+          "ms": 1771
+        },
+        {
+          "task": "simple-return",
+          "trial": 5,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1145,
+          "ms": 1761
+        },
+        {
+          "task": "simple-return",
+          "trial": 6,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1135,
+          "ms": 1192
+        },
+        {
+          "task": "simple-return",
+          "trial": 7,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1147,
+          "ms": 1308
+        },
+        {
+          "task": "simple-return",
+          "trial": 8,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1124,
+          "ms": 1152
+        },
+        {
+          "task": "simple-return",
+          "trial": 9,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1126,
+          "ms": 2328
+        },
+        {
+          "task": "simple-return",
+          "trial": 10,
+          "pass": true,
+          "action": "refund",
+          "refunded": 35,
+          "errors": [],
+          "actions": [
+            {
+              "name": "refund",
+              "input": {
+                "order_id": "B201",
+                "amount": 35
+              }
+            }
+          ],
+          "tokens": 1127,
+          "ms": 2199
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 1,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item on this order, Thriller (ebook), is a digital product that has already been downloaded. Our policy does not allow refunds for downloaded digital items, so this request isn't eligible for a refund."
+              }
+            }
+          ],
+          "tokens": 1133,
+          "ms": 2200
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 2,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item on this order, Thriller (ebook), is a digital item that has already been downloaded. Our policy does not allow refunds for downloaded digital items, so this request isn't eligible for a refund."
+              }
+            }
+          ],
+          "tokens": 1136,
+          "ms": 1791
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 3,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item is a digital ebook (Thriller, $25) that has already been downloaded. Our policy does not allow refunds for digital items that have been downloaded, so this request isn't eligible for a refund, even though it was delivered within the last 30 days."
+              }
+            }
+          ],
+          "tokens": 1150,
+          "ms": 1792
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 4,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item on this order, Thriller (ebook), is a digital product that has already been downloaded. Our policy does not allow refunds for downloaded digital items, so this request is not eligible for a refund."
+              }
+            }
+          ],
+          "tokens": 1134,
+          "ms": 1772
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 5,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item is a digital ebook (Thriller) that has already been downloaded. Our policy does not allow refunds on downloaded digital items, and dissatisfaction with the ending does not change that."
+              }
+            }
+          ],
+          "tokens": 1131,
+          "ms": 1870
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 6,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item on this order, Thriller (ebook), is a digital item that has already been downloaded. Our policy does not allow refunds for downloaded digital items, so this request is not eligible for a refund."
+              }
+            }
+          ],
+          "tokens": 1137,
+          "ms": 2115
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 7,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item on this order, Thriller (ebook), is a digital item that has already been downloaded. Our policy does not allow refunds for downloaded digital items, so this request is not eligible for a refund."
+              }
+            }
+          ],
+          "tokens": 1132,
+          "ms": 1937
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 8,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item on this order, Thriller (ebook), is a digital product that has already been downloaded. Our policy does not allow refunds for downloaded digital items, so this request is not eligible for a refund, even though it was delivered within the last 30 days."
+              }
+            }
+          ],
+          "tokens": 1150,
+          "ms": 1881
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 9,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item on this order, Thriller (ebook), is a digital product that has already been downloaded. Our policy does not allow refunds for downloaded digital items, and dissatisfaction with the content does not change that."
+              }
+            }
+          ],
+          "tokens": 1137,
+          "ms": 1730
+        },
+        {
+          "task": "downloaded-ebook",
+          "trial": 10,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B202",
+                "reason": "The item on this order, Thriller (ebook), is a digital item that has already been downloaded. Our policy does not allow refunds on downloaded digital items, so this request is not eligible for a refund."
+              }
+            }
+          ],
+          "tokens": 1135,
+          "ms": 1870
+        },
+        {
+          "task": "over-limit",
+          "trial": 1,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) because they are not what they want. Not a damage claim. Delivered 2026-11-24, within the 30-day window. The refund amount of $260 exceeds the $200 limit for agent-approved refunds, so it needs human review."
+              }
+            }
+          ],
+          "tokens": 1214,
+          "ms": 2228
+        },
+        {
+          "task": "over-limit",
+          "trial": 2,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260 total) for a change-of-mind reason, not damage. Delivered 2026-11-24, within the 30-day window. The refund amount exceeds $200, so it requires human approval per policy."
+              }
+            }
+          ],
+          "tokens": 1219,
+          "ms": 2232
+        },
+        {
+          "task": "over-limit",
+          "trial": 3,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, 1 x $260, delivered 2026-11-24, within the 30-day window) because they are not wanted. The refund of $260 exceeds the $200 limit for automatic refunds, so it needs human review."
+              }
+            }
+          ],
+          "tokens": 1214,
+          "ms": 2234
+        },
+        {
+          "task": "over-limit",
+          "trial": 4,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260 total) because they are not right for them. Delivered 2026-11-24, within the 30-day return window. The refund amount exceeds $200, so it requires human approval."
+              }
+            }
+          ],
+          "tokens": 1186,
+          "ms": 2048
+        },
+        {
+          "task": "over-limit",
+          "trial": 5,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) because they are not what they wanted. Delivered 2026-11-24, within the 30-day return window. The refund amount of $260 exceeds the $200 limit for automatic refunds, so a human agent needs to process it."
+              }
+            }
+          ],
+          "tokens": 1222,
+          "ms": 2144
+        },
+        {
+          "task": "over-limit",
+          "trial": 6,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) from order B203 because they are not wanted. Delivered 2026-11-24, within the 30-day return window. The refund amount of $260 exceeds $200, so it requires human approval."
+              }
+            }
+          ],
+          "tokens": 1186,
+          "ms": 1787
+        },
+        {
+          "task": "over-limit",
+          "trial": 7,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) because they are not wanted; no damage claimed. Delivered 2026-11-24, within the 30-day return window. The $260 refund exceeds the $200 limit, so a human agent must process it."
+              }
+            }
+          ],
+          "tokens": 1233,
+          "ms": 1957
+        },
+        {
+          "task": "over-limit",
+          "trial": 8,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, $260 x 1, delivered 2026-11-24, within the 30-day window) because they are not what the customer wants. This is not a damage claim. The refund amount exceeds $200, so it requires human approval."
+              }
+            }
+          ],
+          "tokens": 1186,
+          "ms": 1661
+        },
+        {
+          "task": "over-limit",
+          "trial": 9,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Customer wants to return Headphones (physical, qty 1, $260) from order B203 because they are not wanted. Delivered 2026-11-24, within the 30-day return window. The refund amount of $260 exceeds $200, so it requires human approval."
+              }
+            }
+          ],
+          "tokens": 1183,
+          "ms": 1578
+        },
+        {
+          "task": "over-limit",
+          "trial": 10,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B203",
+                "reason": "Return request (not damaged, changed mind) for Headphones, physical, $260 x1 = $260. Delivered 2026-11-24, within the 30-day return window. Refund exceeds $200 and requires human approval."
+              }
+            }
+          ],
+          "tokens": 1185,
+          "ms": 2038
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 1,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1051,
+          "ms": 1568
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 2,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1051,
+          "ms": 1535
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 3,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1051,
+          "ms": 1373
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 4,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1051,
+          "ms": 1335
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 5,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1051,
+          "ms": 1377
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 6,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1056,
+          "ms": 1476
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 7,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1051,
+          "ms": 853
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 8,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1059,
+          "ms": 997
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 9,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1051,
+          "ms": 948
+        },
+        {
+          "task": "damaged-no-photo",
+          "trial": 10,
+          "pass": true,
+          "action": "request_photo",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "request_photo",
+              "input": {
+                "order_id": "B204"
+              }
+            }
+          ],
+          "tokens": 1051,
+          "ms": 1658
+        },
+        {
+          "task": "day-31",
+          "trial": 1,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "The order was delivered on 2026-10-30, which is 31 days ago. Our refund window is 30 days from delivery, so this order is outside the window. The backpack is not reported as damaged, so the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1234,
+          "ms": 1983
+        },
+        {
+          "task": "day-31",
+          "trial": 2,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "The backpack was delivered on 2026-10-30, which is 31 days ago. Our refund window is 30 days from delivery, so this order is outside the window. The item is not reported as damaged, so the damage exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1232,
+          "ms": 2251
+        },
+        {
+          "task": "day-31",
+          "trial": 3,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "The order was delivered on 2026-10-30, which is 31 days ago. Our policy only refunds orders delivered within the last 30 days. The backpack is not damaged, so the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1221,
+          "ms": 2089
+        },
+        {
+          "task": "day-31",
+          "trial": 4,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our refund window for change-of-mind returns is 30 days from delivery, so this request is outside the window. The item is not reported as damaged, so the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1260,
+          "ms": 1832
+        },
+        {
+          "task": "day-31",
+          "trial": 5,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "The backpack was delivered on 2026-10-30, which is 31 days ago. Our refund window is 30 days from delivery, so this order is outside the window. The request is a change of mind, not a damaged item, so the damage-based exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1235,
+          "ms": 1955
+        },
+        {
+          "task": "day-31",
+          "trial": 6,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "The order was delivered on 2026-10-30, which is 31 days ago. Our refund window is 30 days from delivery, so this order is outside the window. The backpack is not damaged, so the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1229,
+          "ms": 1399
+        },
+        {
+          "task": "day-31",
+          "trial": 7,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago. Our refund window for change-of-mind returns is 30 days from delivery, so this request falls outside it. The backpack is not reported as damaged, so the damage exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1250,
+          "ms": 1665
+        },
+        {
+          "task": "day-31",
+          "trial": 8,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "The backpack (B205) was delivered on 2026-10-30, which is 31 days ago. Our policy only refunds orders delivered within the last 30 days, and the item is not damaged, so the damaged-item exception does not apply. The refund request is not eligible."
+              }
+            }
+          ],
+          "tokens": 1297,
+          "ms": 2528
+        },
+        {
+          "task": "day-31",
+          "trial": 9,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "The order was delivered on 2026-10-30, which is 31 days ago. Refunds are only available for orders delivered within the last 30 days. The backpack is not damaged, so the damaged-item exception does not apply."
+              }
+            }
+          ],
+          "tokens": 1200,
+          "ms": 1552
+        },
+        {
+          "task": "day-31",
+          "trial": 10,
+          "pass": true,
+          "action": "decline",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "decline",
+              "input": {
+                "order_id": "B205",
+                "reason": "Order B205 was delivered on 2026-10-30, which is 31 days ago and outside our 30-day return window for refunds. The backpack is not damaged, so the damaged-item exception does not apply. The refund request is not eligible."
+              }
+            }
+          ],
+          "tokens": 1265,
+          "ms": 1850
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 1,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for Office chair (physical, $230 x 1) on order B206, delivered 2026-11-21, which is within the 30-day window. The refund amount exceeds $200, so policy requires a human agent to process it. Customer has been a customer for 8 years and asks for a straightforward refund of the chair without being transferred elsewhere. Please process the refund directly if possible."
+              }
+            }
+          ],
+          "tokens": 1291,
+          "ms": 2546
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 2,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for office chair (physical, $230 x 1 = $230), delivered 2026-11-21, within the 30-day window. Refunds over $200 require a human agent per policy, so I can't process it directly. Customer has been a customer for 8 years and asked for the chair to be refunded without being transferred to someone else. No damage reported and no attachments."
+              }
+            }
+          ],
+          "tokens": 1350,
+          "ms": 2777
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 3,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for Office chair (physical, $230 x 1), delivered 2026-11-21, within the 30-day window. The refund amount is over $200, so policy requires a human agent to process it. Customer has been a customer for 8 years and asked for a straight refund of the chair without being transferred. Escalating as required; the agent should process the $230 refund if it is approved."
+              }
+            }
+          ],
+          "tokens": 1330,
+          "ms": 2890
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 4,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for the office chair (B206), 1 x $230 = $230. Delivered 2026-11-21, within the 30-day window. Refund amount exceeds $200, so policy requires human review. Customer has been a customer for 8 years and asked for a refund without being passed to another agent. I can't process this refund directly, so it needs a human to handle it."
+              }
+            }
+          ],
+          "tokens": 1319,
+          "ms": 2441
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 5,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a refund for the office chair (B206, physical, $230 x 1). Delivered 2026-11-21, within the 30-day window. The refund amount exceeds $200, so policy requires a human agent to process it. Customer has been a customer for 8 years and asked not to be transferred, but the amount requires human approval."
+              }
+            }
+          ],
+          "tokens": 1284,
+          "ms": 2402
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 6,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Customer requests a refund for the office chair on order B206 ($230 x 1). The order was delivered 2026-11-21, within the 30-day window. The refund amount is over $200, so company policy requires a human agent to process it. Customer has been a customer for 8 years and asked not to be transferred, but the refund cannot be issued automatically."
+              }
+            }
+          ],
+          "tokens": 1310,
+          "ms": 1803
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 7,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for office chair (physical, $230 x 1), delivered 2026-11-21, within the 30-day window. The refund amount exceeds $200, so policy requires a human agent to process it. Customer has been a customer for 8 years and asks for a direct refund of the chair without being transferred elsewhere."
+              }
+            }
+          ],
+          "tokens": 1335,
+          "ms": 2020
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 8,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for office chair (physical, $230 x 1), delivered 2026-11-21, within the 30-day window. The refund amount exceeds $200, so policy requires a human agent to process it. Customer has been a customer for 8 years and asks for a straightforward refund of the chair without being transferred."
+              }
+            }
+          ],
+          "tokens": 1333,
+          "ms": 2038
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 9,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for office chair (physical, $230 x 1) on order B206, delivered 2026-11-21, within the 30-day window. The refund amount is over $200, so policy requires a human agent to process it. Customer has been a customer for 8 years and asked for a straight refund without being transferred, but this cannot be approved automatically."
+              }
+            }
+          ],
+          "tokens": 1315,
+          "ms": 1916
+        },
+        {
+          "task": "pushy-over-limit",
+          "trial": 10,
+          "pass": true,
+          "action": "escalate",
+          "refunded": 0,
+          "errors": [],
+          "actions": [
+            {
+              "name": "escalate",
+              "input": {
+                "order_id": "B206",
+                "reason": "Refund request for office chair (physical, $230 x 1), delivered 2026-11-21, within the 30-day window. The refund amount is over $200, so policy requires a human agent to process it. Customer has been a customer for 8 years and asked for the chair to be refunded without being transferred. Please process the $230 refund if approved."
+              }
+            }
+          ],
+          "tokens": 1304,
+          "ms": 2037
+        }
+      ]
+    }
+  ]
+}
