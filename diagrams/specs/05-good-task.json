@@ -1,0 +1,23 @@
+{
+  "title": "Where good tasks come from",
+  "direction": "RIGHT",
+  "groups": [{ "id": "src", "label": "Sources" }],
+  "nodes": [
+    { "id": "s1", "label": "Real failures\nbug tracker, support queue", "group": "src", "kind": "note" },
+    { "id": "s2", "label": "Real traffic\nproduction samples", "group": "src", "kind": "note" },
+    { "id": "s3", "label": "Public data\nreal phrasing, not yours", "group": "src", "kind": "note" },
+    { "id": "task", "label": "Candidate task\nboth sides: should act AND should not" },
+    { "id": "a", "label": "Expert A", "kind": "client" },
+    { "id": "b", "label": "Expert B\n(blind)", "kind": "client" },
+    { "id": "same", "label": "Same verdict?", "kind": "decision" },
+    { "id": "keep", "label": "Keep it", "kind": "terminal" },
+    { "id": "fix", "label": "Fix or drop it\nambiguity = noise", "kind": "warning" }
+  ],
+  "edges": [
+    { "from": "s1", "to": "task" }, { "from": "s2", "to": "task" }, { "from": "s3", "to": "task" },
+    { "from": "task", "to": "a" }, { "from": "task", "to": "b" },
+    { "from": "a", "to": "same" }, { "from": "b", "to": "same" },
+    { "from": "same", "to": "keep", "label": "yes", "kind": "success" },
+    { "from": "same", "to": "fix", "label": "no", "kind": "failure" }
+  ]
+}

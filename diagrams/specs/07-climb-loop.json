@@ -1,0 +1,22 @@
+{
+  "title": "The climbing loop",
+  "direction": "RIGHT",
+  "nodes": [
+    { "id": "run", "label": "Run both suites\nk trials each", "kind": "service" },
+    { "id": "read", "label": "Read the transcripts\nof the failures", "kind": "note" },
+    { "id": "pattern", "label": "Name ONE failure pattern" },
+    { "id": "change", "label": "Change ONE thing\nprompt, tool, model, effort", "kind": "client" },
+    { "id": "again", "label": "Run again", "kind": "service" },
+    { "id": "check", "label": "Hill up\nAND floor intact?", "kind": "decision" },
+    { "id": "keep", "label": "Keep it", "kind": "terminal" },
+    { "id": "revert", "label": "Revert it", "kind": "warning" }
+  ],
+  "edges": [
+    { "from": "run", "to": "read" }, { "from": "read", "to": "pattern" }, { "from": "pattern", "to": "change" },
+    { "from": "change", "to": "again" }, { "from": "again", "to": "check" },
+    { "from": "check", "to": "keep", "label": "yes", "kind": "success" },
+    { "from": "check", "to": "revert", "label": "no", "kind": "failure" },
+    { "from": "keep", "to": "read", "label": "next pattern" },
+    { "from": "revert", "to": "read", "label": "try another" }
+  ]
+}

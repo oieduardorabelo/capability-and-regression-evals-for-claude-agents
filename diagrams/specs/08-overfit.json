@@ -1,0 +1,14 @@
+{
+  "title": "Why the held-out set exists",
+  "direction": "RIGHT",
+  "nodes": [
+    { "id": "t", "label": "You tune on dev\nchange after change", "kind": "client" },
+    { "id": "dev", "label": "Dev score goes up\nyou learned the agent AND the test", "kind": "service" },
+    { "id": "ho", "label": "Held-out score\nonly what the agent learned", "kind": "external" },
+    { "id": "gap", "label": "The gap\n= how much you fit dev", "kind": "warning" }
+  ],
+  "edges": [
+    { "from": "t", "to": "dev" }, { "from": "t", "to": "ho", "label": "never seen" },
+    { "from": "dev", "to": "gap" }, { "from": "ho", "to": "gap" }
+  ]
+}

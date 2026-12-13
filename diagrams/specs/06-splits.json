@@ -1,0 +1,17 @@
+{
+  "title": "One dataset, three jobs",
+  "direction": "RIGHT",
+  "nodes": [
+    { "id": "d", "label": "Labelled dataset", "kind": "database" },
+    { "id": "reg", "label": "Regression\nthe floor", "kind": "service" },
+    { "id": "dev", "label": "Capability dev\nthe hill", "kind": "client" },
+    { "id": "ho", "label": "Capability held-out\nlocked", "kind": "external" },
+    { "id": "g", "label": "Run on every change\nany failure blocks", "kind": "warning" },
+    { "id": "c", "label": "Read failures, tune,\nrun again", "kind": "default" },
+    { "id": "s", "label": "Run before you ship\nnever read while climbing", "kind": "terminal" }
+  ],
+  "edges": [
+    { "from": "d", "to": "reg" }, { "from": "d", "to": "dev" }, { "from": "d", "to": "ho" },
+    { "from": "reg", "to": "g" }, { "from": "dev", "to": "c" }, { "from": "ho", "to": "s" }
+  ]
+}

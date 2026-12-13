@@ -1,0 +1,20 @@
+{
+  "title": "Three kinds of graders",
+  "direction": "RIGHT",
+  "nodes": [
+    { "id": "out", "label": "What the agent produced\n(the outcome, not the path)", "kind": "database" },
+    { "id": "code", "label": "Code grader\nexact checks, state, tool calls\nfast, cheap, can be brittle", "kind": "service" },
+    { "id": "model", "label": "Model grader\nrubric, LLM-as-judge\nflexible, needs calibration", "kind": "client" },
+    { "id": "human", "label": "Human grader\nexpert review, spot checks\ngold standard, slow", "kind": "external" },
+    { "id": "v", "label": "Verdict", "kind": "terminal" }
+  ],
+  "edges": [
+    { "from": "out", "to": "code" },
+    { "from": "out", "to": "model" },
+    { "from": "out", "to": "human" },
+    { "from": "human", "to": "model", "label": "calibrates", "kind": "info" },
+    { "from": "code", "to": "v" },
+    { "from": "model", "to": "v" },
+    { "from": "human", "to": "v" }
+  ]
+}

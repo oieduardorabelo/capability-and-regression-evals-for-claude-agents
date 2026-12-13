@@ -12,7 +12,8 @@
     "slots": "bun scripts/slots.ts",
     "build": "bun scripts/build.ts",
     "verify": "bun scripts/verify.ts",
-    "calibrate": "bun scripts/calibrate.ts"
+    "calibrate": "bun scripts/calibrate.ts",
+    "diagrams": "sh scripts/diagrams.sh"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",

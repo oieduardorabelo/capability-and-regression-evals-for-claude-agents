@@ -1,0 +1,23 @@
+{
+  "title": "Two suites, two jobs",
+  "direction": "DOWN",
+  "groups": [
+    { "id": "cap", "label": "Capability suite: the hill" },
+    { "id": "reg", "label": "Regression suite: the floor" }
+  ],
+  "nodes": [
+    { "id": "c1", "label": "Asks: can it do this YET?", "group": "cap" },
+    { "id": "c2", "label": "Starts low: 20-50%", "group": "cap", "kind": "warning" },
+    { "id": "c3", "label": "A failure = not there yet", "group": "cap" },
+    { "id": "c4", "label": "Watch the pass rate climb", "group": "cap", "kind": "terminal" },
+    { "id": "r1", "label": "Asks: does it STILL do this?", "group": "reg" },
+    { "id": "r2", "label": "Starts near 100%", "group": "reg", "kind": "service" },
+    { "id": "r3", "label": "A failure = do not merge", "group": "reg", "kind": "warning" },
+    { "id": "r4", "label": "Gates every release", "group": "reg", "kind": "terminal" }
+  ],
+  "edges": [
+    { "from": "c1", "to": "c2" }, { "from": "c2", "to": "c3" }, { "from": "c3", "to": "c4" },
+    { "from": "r1", "to": "r2" }, { "from": "r2", "to": "r3" }, { "from": "r3", "to": "r4" },
+    { "from": "c4", "to": "r1", "label": "graduates when it always passes", "kind": "success" }
+  ]
+}

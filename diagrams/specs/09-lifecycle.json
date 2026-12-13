@@ -1,0 +1,18 @@
+{
+  "title": "The life of a task",
+  "direction": "RIGHT",
+  "nodes": [
+    { "id": "new", "label": "New capability task\nfails today", "kind": "warning" },
+    { "id": "climb", "label": "Climbing\npass rate going up", "kind": "client" },
+    { "id": "sat", "label": "Saturated\npasses every trial", "kind": "service" },
+    { "id": "reg", "label": "Graduates\nto regression", "kind": "terminal" },
+    { "id": "gate", "label": "Guards every release", "kind": "service" },
+    { "id": "retire", "label": "Retire when the\nproduct changes", "kind": "note" },
+    { "id": "find", "label": "Find a new, harder task", "kind": "default" }
+  ],
+  "edges": [
+    { "from": "new", "to": "climb" }, { "from": "climb", "to": "sat" }, { "from": "sat", "to": "reg" },
+    { "from": "reg", "to": "gate" }, { "from": "gate", "to": "retire" },
+    { "from": "sat", "to": "find", "label": "the hill is flat", "kind": "info" }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Anatomy of an eval",
+  "direction": "RIGHT",
+  "nodes": [
+    { "id": "task", "label": "Task\ninput + what success looks like", "kind": "note" },
+    { "id": "harness", "label": "Harness\nruns it, k times, clean each time", "kind": "service" },
+    { "id": "agent", "label": "Agent\nmodel + tools + prompt", "kind": "client" },
+    { "id": "transcript", "label": "Transcript\nevery message and tool call", "kind": "default" },
+    { "id": "outcome", "label": "Outcome\nthe final state of the world", "kind": "database" },
+    { "id": "grader", "label": "Grader\ncode, model or human", "kind": "decision" },
+    { "id": "score", "label": "Pass / Fail\nper trial", "kind": "terminal" }
+  ],
+  "edges": [
+    { "from": "task", "to": "harness" },
+    { "from": "harness", "to": "agent", "label": "one trial" },
+    { "from": "agent", "to": "transcript" },
+    { "from": "agent", "to": "outcome" },
+    { "from": "outcome", "to": "grader" },
+    { "from": "transcript", "to": "grader", "label": "sometimes" },
+    { "from": "grader", "to": "score" }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "The release gate",
+  "direction": "RIGHT",
+  "nodes": [
+    { "id": "pr", "label": "A change\nprompt, model, tool", "kind": "client" },
+    { "id": "reg", "label": "Regression\nevery trial passed?", "kind": "decision" },
+    { "id": "block", "label": "Block\nfix the floor first", "kind": "warning" },
+    { "id": "cap", "label": "Capability\ndev + held-out", "kind": "service" },
+    { "id": "report", "label": "Report the trend\nnever blocks", "kind": "note" },
+    { "id": "ship", "label": "Ship", "kind": "terminal" }
+  ],
+  "edges": [
+    { "from": "pr", "to": "reg" },
+    { "from": "reg", "to": "block", "label": "no", "kind": "failure" },
+    { "from": "reg", "to": "cap", "label": "yes", "kind": "success" },
+    { "from": "cap", "to": "report" }, { "from": "report", "to": "ship" }
+  ]
+}

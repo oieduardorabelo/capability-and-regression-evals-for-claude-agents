@@ -1,0 +1,17 @@
+{
+  "title": "Same 5 trials, two questions",
+  "direction": "RIGHT",
+  "nodes": [
+    { "id": "t", "label": "5 trials of one task\npass pass FAIL pass pass", "kind": "note" },
+    { "id": "at", "label": "pass@5\ndid ANY trial pass?", "kind": "decision" },
+    { "id": "hat", "label": "pass^5\ndid EVERY trial pass?", "kind": "decision" },
+    { "id": "yes", "label": "Yes\nit CAN do it", "kind": "terminal" },
+    { "id": "no", "label": "No\nyou can't TRUST it yet", "kind": "warning" }
+  ],
+  "edges": [
+    { "from": "t", "to": "at" },
+    { "from": "t", "to": "hat" },
+    { "from": "at", "to": "yes", "kind": "success" },
+    { "from": "hat", "to": "no", "kind": "failure" }
+  ]
+}
