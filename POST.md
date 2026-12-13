@@ -1,6 +1,6 @@
-# Capability and Regression Evals for Claude Agents
+# Capability and Regression Evals for AI Agents
 
-*You changed the prompt. Is the agent better? Without evals, you find out from your users. This is a guide to the two kinds of evals every agent needs, and everything around them: tasks, trials, graders, pass@k and pass^k, datasets, splits, hill climbing, saturation and the release gate. Every claim comes with a proof box: an experiment on a real agent, Claude Haiku 5.5, that tests it.*
+*You changed the prompt. Is the agent better? Capability evals measure what it’s learning to do. Regression evals protect the behaviours your users already rely on. Here’s how to build both and use them to decide when to ship.*
 
 You ship an agent.
 
@@ -30,7 +30,7 @@ An eval is the same, with a few extra words:
 | **Trial** | One attempt | One run of the agent on one task |
 | **Harness** | The exam room | Runs the trials, each one from a clean start |
 | **Transcript** | The student's working | Every message and tool call in a trial |
-| **Outcome** | The final answer | The state of the world when the trial ends |
+| **Outcome** | The result | The state of the environment when the trial ends |
 | **Grader** | The marking scheme | Turns a trial into pass or fail |
 | **Suite** | The whole exam | A set of tasks with one job |
 
@@ -59,14 +59,7 @@ A **regression eval** asks: *does the agent still do what we rely on?* It should
 | You watch | The pass rate going up | Any single failure |
 | Blocks a release | No | Yes |
 
-Keep them as two numbers. Always.
-
-If you add them into one pass rate, a big gain on the hill hides a small hole in the floor. And the small hole is the one that costs money.
-
-> 🔬 **Proof**
-> **Claim:** one combined pass rate can go up while the floor breaks.
-> **Test:** for each prompt version, compute the combined pass rate and the regression pass^5 separately. Look for a version where the combined number rises while a regression task fails.
-> **Result:** *pending, runs after calibration.*
+Report the scores separately. Suppose two suites have 100 tasks each. Capability goes from 40 to 60 passing tasks, while regression slips from 100 to 99. The combined score rises from 70% to 79.5% even though a behaviour users rely on just broke.
 
 ## 2. One trial is not enough: pass@k and pass^k
 
@@ -81,7 +74,7 @@ So, does the agent pass it? Depends on the question you ask.
 - **pass@k**: did *at least one* of k trials pass? "Can it ever do this?"
 - **pass^k**: did *all* k trials pass? "Can I trust it every time?"
 
-If one trial passes with probability *p*:
+Assume the trials are independent and each has the same probability *p* of passing.
 
 ```
 pass@k = 1 - (1 - p)^k      goes UP with more trials
@@ -96,19 +89,14 @@ That second line is brutal:
 | 90% | 73% | 59% | 35% |
 | 75% | 42% | 24% | 6% |
 
-A "90% agent" fails at least once in 5 tries, 41% of the time.
+A task with a 90% chance of passing per trial has about a 41% chance of failing at least once in five independent trials. To report either metric across a suite, score it separately on each task and average those task scores.
 
 Which one you use depends on the job:
 
-- A coding agent where you keep the best of 5 attempts? **pass@k** is fair.
+- A coding agent can generate five patches and use a reliable check to pick a passing one. **pass@k** measures how often those five attempts contain a pass.
 - A support agent talking to real customers? Every conversation counts. **pass^k**.
 
 Capability suites usually report a pass rate (and pass@k, to see what's *possible*). Regression suites use pass^k. One flaky failure on the floor is still a failure.
-
-> 🔬 **Proof**
-> **Claim:** for a customer-facing agent, pass@5 makes tasks look solved when they aren't.
-> **Test:** count the tasks where Haiku has pass@5 = 1 but pass^5 = 0.
-> **Result:** *pending.*
 
 ## 3. Graders: who marks the exam
 
@@ -118,24 +106,19 @@ A grader turns a trial into a verdict. There are three kinds:
 
 | Grader | Good at | Watch out for |
 | --- | --- | --- |
-| **Code** | Exact checks: the right tool, the right id, a test passing, a file existing | Brittle. Rejects "96.12" when it wanted "96.124991" |
+| **Code** | Exact checks for tool calls, IDs, test results and files | Can reject valid variations, such as an answer rounded to the requested precision |
 | **Model** | Judgment: tone, rubric items, "did it answer the question?" | Not deterministic. Must be calibrated against humans |
 | **Human** | The gold standard | Slow and expensive. Use it to calibrate the other two |
 
 A few rules that save a lot of pain:
 
-- **Grade the outcome, not the path.** Did the refund happen? Not "did it call `get_account` first?" Agents find valid paths you didn't think of.
-- **Use code when you can.** If the answer is a tool call or a state change, check it exactly.
+- **Grade the resulting state.** Check whether the refund reached the right account for the right amount. Check the transcript too when the policy requires the agent to get confirmation before acting.
+- **Use code when you can.** Check exact requirements such as the account ID. Allow a tolerance when several numeric answers are valid.
 - **Give model graders a way out.** An "unknown" option, one judge per dimension, and a check against human labels.
 - **Make it hard to game.** If the agent can pass without doing the task, it will, eventually.
 - **Isolate trials.** Each trial starts from a clean state. Leftover files or history from an earlier trial make results look better than they are.
 
 And the one rule above all of them: **read the transcripts.** You don't know your grader works until you've read the failures it reports. A good failure looks *fair*. It's obvious what the agent got wrong.
-
-> 🔬 **Proof**
-> **Claim:** for an agent whose job is a set of actions, an exact code grader on the outcome is enough, *and* its failures read as fair.
-> **Test:** grade on the set of write calls only (right tools, right ids, nothing extra). Then read 30 failed transcripts and count how many are the grader's fault, not the agent's.
-> **Result:** *pending.*
 
 ## 4. Good tasks: the part everyone skips
 
@@ -143,7 +126,7 @@ An eval is only as good as its tasks. Bad tasks = a flat hill. Every change look
 
 ![Where good tasks come from](diagrams/05-good-task.png)
 
-**Where tasks come from.** Not from your head. If you write the tasks, you write the edge cases you already know, then a prompt that handles exactly those. The prompt becomes the answer key.
+**Where tasks come from.** Start with cases your users actually encounter. A suite made entirely from cases you dreamed up can miss the ways real users phrase requests and the situations they get into.
 
 Better sources:
 
@@ -151,28 +134,14 @@ Better sources:
 - **Real traffic.** A sample of what users actually send.
 - **Public data.** Real phrasing, written by people who are not you.
 
-You don't need many to start. The article: *"20-50 simple tasks drawn from real failures is a great start."*
+Anthropic suggests starting with a few dozen clearly specified tasks drawn from real failures. [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents#collect-tasks-for-the-initial-eval-dataset)
 
-**What makes a task good.** One test:
-
-> *"A good task is one where two domain experts would independently reach the same pass/fail verdict."*
-
-If two experts disagree, the agent can't win. That task just adds noise. The article again: *"Ambiguity in task specifications becomes noise in metrics."*
+**What makes a task good.** Ask two domain experts to grade the same trial independently. If they disagree, clarify the success criteria or give them the missing context before counting the task in your score.
 
 Two more habits:
 
-- **Both directions.** *"Test both the cases where a behavior should occur and where it shouldn't."* If every task needs the agent to act, you'll get an agent that always acts.
-- **A reference solution.** For each task, one known answer that passes the grader. If you can't write one, the task is broken.
-
-> 🔬 **Proof**
-> **Claim:** tasks two experts disagree on are noise, not difficulty.
-> **Test:** label every task twice: once by the policy as code, once by a blind Opus 5.5 that only sees what the agent sees. Compare Haiku's results on tasks they agree on vs tasks they don't.
-> **Result:** *pending.*
-
-> 🔬 **Proof**
-> **Claim:** a one-sided suite hides an agent that acts too much.
-> **Test:** 48 of the 360 tasks need the agent to do *nothing* (a plain question, nothing wrong on the account). Count how often a short day-one prompt changes the account anyway.
-> **Result:** *pending.*
+- **Cover both decisions.** Include tasks where the agent should take an action and tasks where it should leave things alone. A suite that only asks for refunds would miss an agent that refunds every request.
+- **A reference solution.** For each task, run one known valid solution through the grader. If it fails, investigate the task or the grader before using the score.
 
 ## 5. One dataset, three jobs
 
@@ -189,8 +158,8 @@ You have a labelled dataset. Now split it, *before* you start improving anything
 Three rules for the split:
 
 - **Split by source.** Two near-identical messages go in the same split. Otherwise held-out is just dev with a different name.
-- **Stratify.** Every kind of task shows up in both dev and held-out.
-- **Freeze it.** Commit a hash of the held-out file. Any edit shows up in the diff.
+- **Stratify.** Keep the mix of task types comparable across dev and held-out, while keeping related cases together.
+- **Freeze it.** Version the held-out tasks and record which version you used for each release comparison.
 
 And make held-out big enough to mean something. With 3 tasks, one task is 33% of the score. With 90, it's about 1%.
 
@@ -215,14 +184,7 @@ Every change in the loop comes from reading dev failures. After twenty changes, 
 
 ![Why the held-out set exists](diagrams/08-overfit.png)
 
-The held-out score answers that. The agent never trained on it, and neither did you.
-
-**The gap between dev and held-out is how much you fit dev.** A small gap: real progress. A growing gap: stop tuning, you're memorising.
-
-> 🔬 **Proof**
-> **Claim:** after a few rounds of climbing, dev overstates the gain. Held-out tells the truth.
-> **Test:** score dev and held-out after every change in the loop, and plot the gap.
-> **Result:** *pending.*
+Compare the original agent and the release candidate on the same held-out tasks. If most of the dev gains disappear, you may have tuned to the cases you read. Check for differences in task mix and ordinary trial variation before drawing a conclusion. If you tune in response to held-out results, reserve a fresh set for the next independent check.
 
 ## 8. Saturation, graduation and broken tasks
 
@@ -230,21 +192,11 @@ Tasks have a life:
 
 ![The life of a task](diagrams/09-lifecycle.png)
 
-**Saturation.** *"Eval saturation occurs when an agent passes all of the solvable tasks, leaving no room for improvement."* A saturated suite looks like good news. It's really a suite that can't tell you anything any more. And as you get close, progress looks slower than it is, because only the hardest tasks are left.
+**Saturation.** When the agent already passes almost every task in the capability suite, the score has little room to show further improvement. Add harder tasks that reflect work you still want the agent to learn.
 
 **Graduation.** When a capability task passes every trial, release after release, move it to the regression suite. You don't need to climb it any more. You need to never lose it. Then go find a new, harder task for the hill.
 
-**The other end: 0%.** A task that fails every single trial, even on the strongest model, is usually not hard. It's broken. *"A 0% pass rate across many trials (i.e. 0% pass@100) is most often a signal of a broken task, not an incapable agent."* Wrong label, missing information, a grader that can't be satisfied. Fix it before you climb it.
-
-> 🔬 **Proof**
-> **Claim:** when the hard part of a task is *applying* a rule, not *knowing* it, writing the rules into the prompt doesn't saturate the suite.
-> **Test:** run Haiku with every rule written out in the prompt. Capability should land around 60-80%, not 100%.
-> **Result:** *pending.*
-
-> 🔬 **Proof**
-> **Claim:** tasks the strongest model fails every time are mostly broken, not hard.
-> **Test:** for every task Haiku fails 5/5, check whether Opus 5.5, with the full rules and labelling blind, reached the same answer as the label. Review the ones where it didn't, and count broken vs hard.
-> **Result:** *pending.*
+**A task that never passes.** Check the label, the information available to the agent and whether a known valid solution passes the grader. Once you’ve ruled out defects in the task, repeated failures can tell you where the agent still struggles.
 
 ## 9. The release gate
 
@@ -254,7 +206,7 @@ Put it all together, and a release decision is short:
 
 - **The floor decides.** Every regression task, every trial. One failure blocks.
 - **The hill informs.** Capability scores go in the report. They show the trend. They never block on their own.
-- **Watch the side numbers.** Tokens, latency, incomplete trials (refusals, cut-offs, API errors). An incomplete trial is not a pass and not a fail. It's a rerun.
+- **Track tokens, latency and invalid trials.** Rerun trials invalidated by a harness or infrastructure failure. Grade refusals and runs that hit the agent’s own time or step budget against the task’s success criteria.
 
 ## 10. Evals are not the whole picture
 
@@ -270,26 +222,7 @@ So evals sit next to other layers:
 | User feedback and support tickets | The failures nobody wrote a task for |
 | Reading transcripts | Everything the numbers flatten |
 
-And the loop closes: every new failure from those layers becomes a new task. Real failures in, regression tasks out.
-
-## The experiment behind the proof boxes
-
-Every 🔬 box runs on one agent, built for this guide.
-
-A card support agent for a small bank, on Claude Haiku 5.5, run headless through Claude Code with its tools served by a small MCP server. It reads a customer message and the account, then refunds, disputes, freezes a card, escalates or replies. The tasks come from 360 real customer messages in the [Banking77](https://huggingface.co/datasets/PolyAI/banking77) dataset. Each account is built by code to fit its message, and every label comes from the policy written as code. A blind Opus 5.5 labels every task a second time, and I review every disagreement.
-
-How the dataset is built, and why, is in [DATASET.md](DATASET.md).
-
-| Claim | Section | Status |
-| --- | --- | --- |
-| One combined number hides a broken floor | 1 | pending |
-| pass@5 overstates a customer-facing agent | 2 | pending |
-| An exact outcome grader is enough, and fair | 3 | pending |
-| Expert disagreement = noise | 4 | pending |
-| One-sided suites hide over-acting | 4 | pending |
-| Dev overstates gains, held-out doesn't | 7 | pending |
-| Writing the rules down doesn't saturate | 8 | pending |
-| 0% on the strongest model = broken task | 8 | pending |
+Turn recurring or consequential failures from these sources into eval tasks. Once a fix is reliable, add the task to the regression suite.
 
 ## Why it matters
 
@@ -303,4 +236,4 @@ Everything else (trials, pass^k, graders, two experts, held-out sets, graduation
 
 ---
 
-Source: [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents), Anthropic. Dataset: [Banking77](https://huggingface.co/datasets/PolyAI/banking77), PolyAI, CC BY 4.0. Code: [capability-and-regression-evals-for-claude-agents](https://github.com/oieduardorabelo/capability-and-regression-evals-for-claude-agents).
+This guide builds on Anthropic Engineering’s [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents).
