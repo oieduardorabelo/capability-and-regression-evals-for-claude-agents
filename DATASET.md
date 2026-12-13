@@ -60,10 +60,10 @@ That's where I expect Haiku to slip.
 | Step | What | Who | Output |
 | --- | --- | --- | --- |
 | 1. Seeds | Sample real messages from Banking77: 13 in-scope intents, plus out-of-scope ones (change PIN, exchange rates…) for the "do nothing" side | code | `seeds.jsonl` |
-| 2. Slots | Read each message, pull out what it says: merchant type, amount, currency, time, request or question, extra asks | Opus 5.5 | `slots.jsonl` |
+| 2. Slots | Read each message, pull out what it says: merchant type, amount, currency, time, request or question, extra asks | Opus 5.5, subscription | `slots.jsonl` |
 | 3. Scenario | Build an account that fits the slots, then turn one difficulty knob | code | `tasks.jsonl` |
 | 4. Label | Run the policy code on the hidden scenario: the expected set of write calls | code | label per task |
-| 5. Verify | A second labeler sees only message + account + policy. No hidden scenario. Labels it blind | Opus 5.5 | agree / disagree |
+| 5. Verify | A second labeler sees only message + account + policy. No hidden scenario. Labels it blind | Opus 5.5, subscription | agree / disagree |
 | 6. Review | I read every disagreement. Fix the generator, fix the policy text, or drop the task | me | `review.md` |
 | 7. Calibrate | Haiku 5.5, 5 trials per task, with the day-one prompt (v0) and the full policy prompt | Haiku 5.5 | pass rate per task |
 | 8. Split | Stratify by intent × knob × difficulty. Freeze | code | 3 files + hashes |
@@ -102,7 +102,7 @@ Split rules:
 - Split by seed message. Near-duplicates stay together.
 - Every intent and every knob shows up in both dev and held-out.
 - Held-out lives in its own file. Its SHA-256 is committed, so any edit shows up in the diff.
-- A task Opus fails 5/5 with the full policy is probably broken, not hard. The article again: *"0% pass@100 is most often a signal of a broken task."* It goes back to review, not into the suite.
+- A task the blind Opus can't reach (it disagrees with the label) is probably broken, not hard: the strongest model had the full policy and still got another answer. The article again: *"0% pass@100 is most often a signal of a broken task."* It stays out unless my review keeps it.
 
 ## 4. What a good hill looks like
 
@@ -118,13 +118,16 @@ If the full policy hits 100%, the hill is just "write the rules down". One edit 
 
 That's a hill worth climbing.
 
-## 5. Cost (rough)
+## 5. Who pays for what
 
-| Step | Calls |
-| --- | --- |
-| Slots + blind label | ~720 Opus 5.5 calls, short |
-| Calibration | ~290 tasks × 5 trials × 2 prompts ≈ 2,900 Haiku 5.5 trials, 2–3 calls each |
-| Broken-task check | Opus, only on the full-policy failures |
+Two pockets, never mixed:
+
+| Pocket | Runs | How |
+| --- | --- | --- |
+| **API credits** | Only the agent under test: Haiku 5.5. ~290 tasks × 5 trials × 2 prompts ≈ 2,900 trials | `src/api.ts`, via `ant auth login` |
+| **Claude subscription** | Every dataset helper: slots, blind labels | `src/claude-cli.ts`, headless `claude -p` |
+
+The proof runs get the credits. Building the dataset never touches them.
 
 ---
 

@@ -1,6 +1,6 @@
 /** The card support agent: one customer message in, a few tool calls, a reply out. */
 import Anthropic from "@anthropic-ai/sdk";
-import { client } from "./claude";
+import { AGENT_MODEL, client } from "./api";
 import type { Task, Write, WriteTool } from "./types";
 
 const id = (name: string, description: string) => ({ [name]: { type: "string", description } });
@@ -31,7 +31,7 @@ export type Run = { end: End; writes: Write[]; turns: number; tokens: number; ms
 
 const MAX_TURNS = 8;
 
-export async function runAgent(task: Task, policy: string, model: string, effort: "low" | "medium" | "high"): Promise<Run> {
+export async function runAgent(task: Task, policy: string, effort: "low" | "medium" | "high"): Promise<Run> {
   const system = `You are a card support agent for a bank. Today is ${task.account.today}.
 Read the account with get_account, take the actions the policy calls for, then finish with reply.
 
@@ -45,7 +45,7 @@ ${policy}`;
   for (let turn = 1; turn <= MAX_TURNS; turn++) {
     let r: Anthropic.Message;
     try {
-      r = await client.messages.create({ model, max_tokens: 8000, output_config: { effort }, system, tools: TOOLS, messages });
+      r = await client.messages.create({ model: AGENT_MODEL, max_tokens: 8000, output_config: { effort }, system, tools: TOOLS, messages });
     } catch (e) {
       return run("api_error", turn, e instanceof Anthropic.APIError ? `${e.status} ${e.message}` : String(e));
     }

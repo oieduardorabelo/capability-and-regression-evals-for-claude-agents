@@ -4,7 +4,7 @@
  *
  *   bun scripts/review.ts
  */
-import { readJsonl } from "../src/claude";
+import { readJsonl } from "../src/io";
 import { writeKey } from "../src/policy";
 import type { Task, Write } from "../src/types";
 import type { Verdict } from "./verify";

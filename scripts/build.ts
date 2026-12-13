@@ -5,7 +5,7 @@
  *
  *   bun scripts/build.ts [seeds.jsonl] [slots.jsonl] [tasks.jsonl]
  */
-import { readJsonl } from "../src/claude";
+import { readJsonl } from "../src/io";
 import { KNOBS } from "../src/intents";
 import { label } from "../src/policy";
 import { build } from "../src/scenario";

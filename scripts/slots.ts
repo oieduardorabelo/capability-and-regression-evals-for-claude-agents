@@ -1,12 +1,12 @@
 /**
- * Step 2. Opus reads each seed message and writes down what it says, so the account we
+ * Step 2. Opus (on the Claude subscription, see src/claude-cli.ts) reads each seed message and writes down what it says, so the account we
  * build next fits the words. Resumable: seeds already in the output file are skipped.
  *
  *   bun scripts/slots.ts [seeds.jsonl] [slots.jsonl]
  */
-import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import { z } from "zod";
-import { appendJsonl, client, finished, OPUS, pool, readJsonl } from "../src/claude";
+import { ask } from "../src/claude-cli";
+import { appendJsonl, pool, readJsonl } from "../src/io";
 import { QUESTION_RULE } from "../src/policy";
 import type { Seed, Slots } from "../src/types";
 
@@ -36,14 +36,6 @@ const todo = seeds.filter((s) => !done.has(s.id));
 console.log(`${todo.length} of ${seeds.length} seeds to read`);
 
 await pool(todo, 8, async (s) => {
-  const r = await client.messages.parse({
-    model: OPUS,
-    max_tokens: 4000,
-    output_config: { effort: "low", format: zodOutputFormat(SlotsSchema) },
-    system: SYSTEM,
-    messages: [{ role: "user", content: s.text }],
-  });
-  finished(r);
-  if (!r.parsed_output) throw new Error(`${s.id}: no parsed output`);
-  await appendJsonl(out, { seed_id: s.id, slots: r.parsed_output } satisfies Row);
+  const slots = await ask({ system: SYSTEM, prompt: s.text, schema: SlotsSchema, effort: "low" });
+  await appendJsonl(out, { seed_id: s.id, slots } satisfies Row);
 });

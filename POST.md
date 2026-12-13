@@ -243,7 +243,7 @@ Tasks have a life:
 
 > 🔬 **Proof**
 > **Claim:** tasks the strongest model fails every time are mostly broken, not hard.
-> **Test:** run Opus 5.5 with the full rules on every task Haiku always fails. Review each one Opus also fails 5/5, and count broken vs hard.
+> **Test:** for every task Haiku fails 5/5, check whether Opus 5.5, with the full rules and labelling blind, reached the same answer as the label. Review the ones where it didn't, and count broken vs hard.
 > **Result:** *pending.*
 
 ## 9. The release gate

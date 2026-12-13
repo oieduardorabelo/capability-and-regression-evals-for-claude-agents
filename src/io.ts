@@ -1,10 +1,4 @@
-import Anthropic from "@anthropic-ai/sdk";
 import { appendFile } from "node:fs/promises";
-
-export const OPUS = "claude-opus-5-5";
-export const HAIKU = "claude-haiku-5-5";
-
-export const client = new Anthropic({ maxRetries: 6 });
 
 export async function readJsonl<T>(path: string): Promise<T[]> {
   const f = Bun.file(path);
@@ -28,10 +22,4 @@ export async function pool<T>(items: T[], size: number, fn: (item: T) => Promise
     }
   };
   await Promise.all(Array.from({ length: Math.min(size, items.length) }, worker));
-}
-
-/** Text of a response, after checking it finished cleanly. */
-export function finished(r: Anthropic.Message): void {
-  if (r.stop_reason === "refusal") throw new Error(`refusal: ${r.stop_details?.category ?? "unknown"}`);
-  if (r.stop_reason === "max_tokens") throw new Error("cut off at max_tokens");
 }

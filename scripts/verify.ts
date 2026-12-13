@@ -1,14 +1,14 @@
 /**
- * Step 5. The second expert. Opus sees only what the agent would see (message, account,
+ * Step 5. The second expert. Opus (on the Claude subscription, see src/claude-cli.ts) sees only what the agent would see (message, account,
  * full policy) and labels the task blind. No hidden claim, no code label.
  * Agree = same set of writes as the policy code. Resumable.
  *
  *   bun scripts/verify.ts [tasks.jsonl] [verify.jsonl]
  */
 import { createHash } from "node:crypto";
-import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import { z } from "zod";
-import { appendJsonl, client, finished, OPUS, pool, readJsonl } from "../src/claude";
+import { ask } from "../src/claude-cli";
+import { appendJsonl, pool, readJsonl } from "../src/io";
 import { grade } from "../src/grader";
 import { POLICY_TEXT } from "../src/policy";
 import type { Task, Write } from "../src/types";
@@ -39,16 +39,12 @@ const todo = tasks.filter((t) => !done.has(`${t.id}|${inputHash(t)}`));
 console.log(`${todo.length} of ${tasks.length} tasks to label`);
 
 await pool(todo, 8, async (t) => {
-  const r = await client.messages.parse({
-    model: OPUS,
-    max_tokens: 16000,
-    output_config: { effort: "high", format: zodOutputFormat(Label) },
+  const l = await ask({
     system: SYSTEM,
-    messages: [{ role: "user", content: `Today is ${t.account.today}.\n\n<message>\n${t.message}\n</message>\n\n<account>\n${JSON.stringify(t.account, null, 1)}\n</account>` }],
+    prompt: `Today is ${t.account.today}.\n\n<message>\n${t.message}\n</message>\n\n<account>\n${JSON.stringify(t.account, null, 1)}\n</account>`,
+    schema: Label,
+    effort: "high",
   });
-  finished(r);
-  const l = r.parsed_output;
-  if (!l) throw new Error(`${t.id}: no parsed output`);
   const opus: Write[] = l.writes.map((w) => (w.tool === "escalate" ? { tool: "escalate" } : { tool: w.tool, target: w.target ?? "" }));
   await appendJsonl(out, { task_id: t.id, input_hash: inputHash(t), agree: grade(opus, t.expected).pass, opus, code: t.expected, ambiguous: l.ambiguous, note: l.note } satisfies Verdict);
 });

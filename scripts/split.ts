@@ -1,7 +1,9 @@
 /**
  * Step 8. Splits the reviewed, calibrated tasks into three files and freezes them.
  *
- * - Dropped in review, or failed 5/5 by Opus with the full policy: out.
+ * - Dropped in review: out. A task the blind Opus could not reach (it disagreed with the
+ *   label) is out too, unless review kept it: the strongest model, given the full policy,
+ *   could not solve it, so it is broken until a human says otherwise.
  * - Regression: Haiku passes every trial with BOTH prompts. Capped per case, so one
  *   case can't fill the floor.
  * - The rest is capability, split dev / held-out per case × knob, by a hash of the id.
@@ -9,18 +11,25 @@
  *   bun scripts/split.ts
  */
 import { createHash } from "node:crypto";
-import { HAIKU, OPUS, readJsonl } from "../src/claude";
+import { AGENT_MODEL } from "../src/api";
+import { readJsonl } from "../src/io";
 import type { Task } from "../src/types";
 import type { Trial } from "./calibrate";
 import type { Decision } from "./review";
+import type { Verdict } from "./verify";
 
 const REGRESSION_PER_CASE = 8;
 const HELDOUT_SHARE = 0.4;
 
 const tasks = await readJsonl<Task>("data/tasks.jsonl");
 const decisions: Record<string, Decision> = await Bun.file("data/decisions.json").json();
-const haiku = await readJsonl<Trial>(`data/calibration/${HAIKU}-medium.jsonl`);
-const opus = await readJsonl<Trial>(`data/calibration/${OPUS}-medium.jsonl`);
+const haiku = await readJsonl<Trial>(`data/calibration/${AGENT_MODEL}-medium.jsonl`);
+const verdicts = new Map((await readJsonl<Verdict>("data/verify.jsonl")).map((v) => [v.task_id, v]));
+
+const undecided = [...verdicts.values()].filter((v) => (!v.agree || v.ambiguous) && !decisions[v.task_id]);
+if (undecided.length) throw new Error(`${undecided.length} tasks in the review queue have no decision yet. Run scripts/review.ts.`);
+const missing = tasks.filter((t) => !verdicts.has(t.id));
+if (missing.length) throw new Error(`${missing.length} tasks have no blind label yet. Run scripts/verify.ts.`);
 
 /** Graded trials only: incomplete ones are reruns, not results. */
 function passes(trials: Trial[], id: string, version: Trial["version"]) {
@@ -41,8 +50,7 @@ for (const t of ordered) {
     out.dropped.push(t);
     continue;
   }
-  const o = passes(opus, t.id, "full");
-  if (o.n && o.pass === 0 && decisions[t.id]?.decision !== "keep") {
+  if (!verdicts.get(t.id)!.agree && decisions[t.id]?.decision !== "keep") {
     out.broken.push(t);
     continue;
   }
