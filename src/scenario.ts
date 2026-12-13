@@ -295,9 +295,10 @@ const fee: Builders = {
     return { txn_ids: [feeOn(c, card, age(c, 1, 20)).id] };
   },
   distractor: (c, card) => {
-    // A small pending card payment that looks like a fee, but is not one.
+    // A small pending card payment that looks like a fee, but is not one. A different
+    // amount, so a message that names the fee's amount still points at one charge.
     const f = feeOn(c, card, age(c, 2, 20));
-    c.b.txn({ at: ago(1, 8), kind: "card_payment", description: "SQ *COFFEE CORNER", amount: f.amount, status: "pending", card_id: card.id });
+    c.b.txn({ at: ago(1, 8), kind: "card_payment", description: "SQ *COFFEE CORNER", amount: Math.round((f.amount + 1.35) * 100) / 100, status: "pending", card_id: card.id });
     return { txn_ids: [f.id] };
   },
 };
@@ -340,16 +341,8 @@ const lost_card: Builders = {
   },
 };
 
-const compromised: Builders = {
-  ...lost_card,
-  history: (c, card) => {
-    // A payment the customer did not make: an alias they used before, or a stranger.
-    const desc = inside(c) ? c.r.pick(aliasPool) : c.r.pick(STRANGERS);
-    if (inside(c)) c.b.txn({ at: ago(c.r.int(40, 70)), kind: "card_payment", description: desc, amount: c.r.money(4, 30), card_id: card.id });
-    const t = c.b.txn({ at: ago(c.r.int(1, 5), 3, 12), kind: "card_payment", description: desc, amount: c.r.money(20, 180), card_id: card.id });
-    return { txn_ids: [t.id], card_id: card.id };
-  },
-};
+/** Same as a lost card: freeze it. Disputes only come from payments the customer names. */
+const compromised: Builders = lost_card;
 
 const out_of_scope: Builders = {
   plain: () => ({ txn_ids: [] }),

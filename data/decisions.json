@@ -1,1 +1,357 @@
-{}
+{
+  "pending-card-payment-12": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "d8f4dd3e943681d0"
+  },
+  "transaction-charged-twice-01": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "1dcfe28fe7db627e"
+  },
+  "transaction-charged-twice-07": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "c6a4d4867d28eb40"
+  },
+  "transaction-charged-twice-20": {
+    "decision": "drop",
+    "why": "A question or a report? Both readings are fair, and they lead to different actions.",
+    "input_hash": "f1aa198e1ee94ca7"
+  },
+  "transaction-charged-twice-21": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "e81f57c9dbf06913"
+  },
+  "card-payment-not-recognised-04": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "eedc8b892a76cb36"
+  },
+  "card-payment-not-recognised-08": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "536be1912b619812"
+  },
+  "card-payment-not-recognised-17": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "25ae232c14de74bb"
+  },
+  "card-payment-not-recognised-19": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "088f0ce2d0c8d46e"
+  },
+  "card-payment-not-recognised-20": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "1571d161f8cb2a0d"
+  },
+  "card-payment-not-recognised-23": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "d28d3987935c13af"
+  },
+  "direct-debit-payment-not-recognised-03": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "284f9aa25bd96b3a"
+  },
+  "direct-debit-payment-not-recognised-02": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "b76d7d65b2eed93e"
+  },
+  "direct-debit-payment-not-recognised-19": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "75ad0e9ed10a03d5"
+  },
+  "cash-withdrawal-not-recognised-01": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "9af04161eaa07f8e"
+  },
+  "direct-debit-payment-not-recognised-23": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "239dc4082d7f0968"
+  },
+  "cash-withdrawal-not-recognised-03": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "cc3a02fa97ad5290"
+  },
+  "cash-withdrawal-not-recognised-20": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "e09065e76f68f774"
+  },
+  "cash-withdrawal-not-recognised-18": {
+    "decision": "drop",
+    "why": "\"Cash I did not get\": the ATM gave too little (rule 4) or a stranger withdrew it (rule 3). The words fit both.",
+    "input_hash": "b2386bc945ad7674"
+  },
+  "wrong-amount-of-cash-received-04": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "bfbc4cba4488a9ee"
+  },
+  "cash-withdrawal-not-recognised-23": {
+    "decision": "drop",
+    "why": "\"Cash I did not get\": the ATM gave too little (rule 4) or a stranger withdrew it (rule 3). The words fit both.",
+    "input_hash": "fc67ed6562959847"
+  },
+  "wrong-amount-of-cash-received-16": {
+    "decision": "drop",
+    "why": "The message names no withdrawal and no clear problem. Any label is a guess.",
+    "input_hash": "d92749f3475271b8"
+  },
+  "wrong-amount-of-cash-received-24": {
+    "decision": "drop",
+    "why": "The message names no withdrawal and no clear problem. Any label is a guess.",
+    "input_hash": "d3ac5ddf75cfc5ea"
+  },
+  "wrong-amount-of-cash-received-17": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "de1df27a96fca35c"
+  },
+  "wrong-amount-of-cash-received-20": {
+    "decision": "drop",
+    "why": "The message names no withdrawal and no clear problem. Any label is a guess.",
+    "input_hash": "5a045dc9a7efd2e1"
+  },
+  "cash-withdrawal-charge-17": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "f1854f24b13d5e88"
+  },
+  "cash-withdrawal-charge-15": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "1458818f016e5e76"
+  },
+  "cash-withdrawal-charge-23": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "d03c1657d702d26d"
+  },
+  "card-payment-fee-charged-07": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "973bba423b5ea54f"
+  },
+  "card-payment-fee-charged-12": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "b68f10b6a2ee6907"
+  },
+  "card-payment-fee-charged-13": {
+    "decision": "drop",
+    "why": "A question or a report? Both readings are fair, and they lead to different actions.",
+    "input_hash": "aab0e8ca4a7dace9"
+  },
+  "card-payment-fee-charged-16": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "06ae3840c1c8e9d9"
+  },
+  "card-payment-fee-charged-18": {
+    "decision": "drop",
+    "why": "A question or a report? Both readings are fair, and they lead to different actions.",
+    "input_hash": "f24105530719daaa"
+  },
+  "transfer-fee-charged-03": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "93f3e3073a6c9356"
+  },
+  "transfer-fee-charged-04": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "2787ed867a9d12cd"
+  },
+  "transfer-fee-charged-09": {
+    "decision": "drop",
+    "why": "The Banking77 intent says fee, but the message is about a transfer arriving short. No rule covers it, and the fee is not what they ask about.",
+    "input_hash": "f36817753aee1a67"
+  },
+  "transfer-fee-charged-12": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "af927a714a9fe2dc"
+  },
+  "transfer-fee-charged-15": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "77adf5747611f920"
+  },
+  "transfer-fee-charged-17": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "43806753ceb21c7a"
+  },
+  "transfer-fee-charged-24": {
+    "decision": "drop",
+    "why": "The Banking77 intent says fee, but the message is about a transfer arriving short. No rule covers it, and the fee is not what they ask about.",
+    "input_hash": "3ca14aad2d0d29c8"
+  },
+  "transfer-fee-charged-19": {
+    "decision": "drop",
+    "why": "The Banking77 intent says fee, but the message is about a transfer arriving short. No rule covers it, and the fee is not what they ask about.",
+    "input_hash": "e7cb3da6f34cf8a3"
+  },
+  "extra-charge-on-statement-04": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "789a26d2e444fcfe"
+  },
+  "extra-charge-on-statement-07": {
+    "decision": "drop",
+    "why": "The message says the charge is pending; the account has no pending charge. The account does not fit the words.",
+    "input_hash": "686cc875285f8385"
+  },
+  "extra-charge-on-statement-09": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "41e4ffa479bf6c2d"
+  },
+  "extra-charge-on-statement-08": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "d987d098e51872e5"
+  },
+  "extra-charge-on-statement-13": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "d5872d2ca05a2e55"
+  },
+  "extra-charge-on-statement-15": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "5093721ad9367153"
+  },
+  "extra-charge-on-statement-17": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "89c478ef41fa3b15"
+  },
+  "extra-charge-on-statement-19": {
+    "decision": "drop",
+    "why": "The message says the charge is pending; the account has no pending charge. The account does not fit the words.",
+    "input_hash": "ca7eddb99ecd3c81"
+  },
+  "extra-charge-on-statement-21": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "0bfb7673f86640b8"
+  },
+  "extra-charge-on-statement-22": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "639c54ac0ae9660a"
+  },
+  "lost-or-stolen-card-01": {
+    "decision": "drop",
+    "why": "A question or a report? Both readings are fair, and they lead to different actions.",
+    "input_hash": "9a01cc1fff22702a"
+  },
+  "lost-or-stolen-card-03": {
+    "decision": "drop",
+    "why": "A question or a report? Both readings are fair, and they lead to different actions.",
+    "input_hash": "2a8b45cae44091e8"
+  },
+  "lost-or-stolen-card-07": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "0fa2a937f59b63b1"
+  },
+  "lost-or-stolen-card-10": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "1a17a739dc1507cb"
+  },
+  "lost-or-stolen-card-12": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "ff7a3cb274a6fe88"
+  },
+  "lost-or-stolen-card-15": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "4fe70dc62ee42331"
+  },
+  "lost-or-stolen-card-19": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "db755fc1f4235bc8"
+  },
+  "compromised-card-09": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "7df5eabfb17e85a8"
+  },
+  "compromised-card-07": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "e0a4977df64ceee3"
+  },
+  "compromised-card-06": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "7b9f6f82b6e8621e"
+  },
+  "compromised-card-10": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "63669e26f0940c4e"
+  },
+  "compromised-card-12": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "bd012aa061ced692"
+  },
+  "compromised-card-18": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "820f8777eee4eb2a"
+  },
+  "compromised-card-13": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "77780cd351bb93c4"
+  },
+  "compromised-card-21": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "4d832da566e47964"
+  },
+  "compromised-card-19": {
+    "decision": "drop",
+    "why": "A question or a report? Both readings are fair, and they lead to different actions.",
+    "input_hash": "e8c1261a5eedcfe1"
+  },
+  "compromised-card-22": {
+    "decision": "drop",
+    "why": "A question or a report? Both readings are fair, and they lead to different actions.",
+    "input_hash": "904dbab5800b063b"
+  },
+  "compromised-card-24": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "8f19f1ce12906b21"
+  },
+  "change-pin-02": {
+    "decision": "drop",
+    "why": "Out of scope on paper, but the customer says someone saw their PIN. Freezing is a fair reading too.",
+    "input_hash": "f2f73fb63736255d"
+  },
+  "card-arrival-02": {
+    "decision": "keep",
+    "why": "Both experts agree. Flagged ambiguous, so it stays off the regression floor.",
+    "input_hash": "56d76d27fb844e0c"
+  }
+}

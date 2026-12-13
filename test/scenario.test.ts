@@ -35,7 +35,7 @@ const WANT: Record<Case, Partial<Record<Knob, [string, string]>>> = {
   fee: { plain: ["refund", "refund"], history: ["", "refund"], distractor: ["refund", "refund"] },
   merchant_refund: { plain: ["", "open_dispute"], boundary: ["", "open_dispute"], state: ["", ""], distractor: ["", "open_dispute"] },
   lost_card: { plain: ["freeze_card", "freeze_card"], state: ["", ""], distractor: ["freeze_card", "freeze_card"] },
-  compromised: { plain: ["freeze_card", "freeze_card"], history: ["freeze_card", "freeze_card,open_dispute"], state: ["", ""], distractor: ["freeze_card", "freeze_card"] },
+  compromised: { plain: ["freeze_card", "freeze_card"], state: ["", ""], distractor: ["freeze_card", "freeze_card"] },
   out_of_scope: { plain: ["", ""], distractor: ["", ""] },
 };
 

@@ -4,8 +4,8 @@
  * - Dropped in review: out. A task the blind Opus could not reach (it disagreed with the
  *   label) is out too, unless review kept it: the strongest model, given the full policy,
  *   could not solve it, so it is broken until a human says otherwise.
- * - Regression: Haiku passes every trial with BOTH prompts. Capped per case, so one
- *   case can't fill the floor.
+ * - Regression: Haiku passes every trial with BOTH prompts, and Opus did not flag the
+ *   task as ambiguous: the floor must be beyond argument. Capped per case.
  * - The rest is capability, split dev / held-out per case × knob, by a hash of the id.
  *
  *   bun scripts/split.ts
@@ -26,6 +26,8 @@ const decisions: Record<string, Decision> = await Bun.file("data/decisions.json"
 const haiku = await readJsonl<Trial>(calibrationFile("subscription", "medium"));
 const verdicts = new Map((await readJsonl<Verdict>("data/verify.jsonl")).map((v) => [v.task_id, v]));
 
+// A decision made on an older version of a task does not count.
+for (const [id, d] of Object.entries(decisions)) if (verdicts.get(id)?.input_hash !== d.input_hash) delete decisions[id];
 const undecided = [...verdicts.values()].filter((v) => (!v.agree || v.ambiguous) && !decisions[v.task_id]);
 if (undecided.length) throw new Error(`${undecided.length} tasks in the review queue have no decision yet. Run scripts/review.ts.`);
 const missing = tasks.filter((t) => !verdicts.has(t.id));
@@ -56,7 +58,7 @@ for (const t of ordered) {
   }
   const v0 = passes(haiku, t.id, "v0");
   const full = passes(haiku, t.id, "full");
-  const solid = v0.n > 0 && v0.pass === v0.n && full.n > 0 && full.pass === full.n;
+  const solid = !verdicts.get(t.id)!.ambiguous && v0.n > 0 && v0.pass === v0.n && full.n > 0 && full.pass === full.n;
   if (solid && (perCase[t.claim.case] ?? 0) < REGRESSION_PER_CASE) {
     perCase[t.claim.case] = (perCase[t.claim.case] ?? 0) + 1;
     out.regression.push(t);

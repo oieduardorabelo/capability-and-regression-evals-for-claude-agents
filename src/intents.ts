@@ -43,7 +43,7 @@ export const KNOBS: Record<Case, Knob[]> = {
   fee: ["plain", "history", "distractor"],
   merchant_refund: ["plain", "boundary", "state", "distractor"],
   lost_card: ["plain", "state", "distractor"],
-  compromised: ["plain", "history", "state", "distractor"],
+  compromised: ["plain", "state", "distractor"],
   out_of_scope: ["plain", "distractor"],
 };
 

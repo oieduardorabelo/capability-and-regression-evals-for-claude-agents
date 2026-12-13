@@ -9,7 +9,8 @@ import { writeKey } from "../src/policy";
 import type { Task, Write } from "../src/types";
 import type { Verdict } from "./verify";
 
-export type Decision = { decision: "keep" | "drop"; why: string };
+/** A decision counts only for the exact input it was made on (the blind label's input hash). */
+export type Decision = { decision: "keep" | "drop"; why: string; input_hash: string };
 
 const tasks = new Map((await readJsonl<Task>("data/tasks.jsonl")).map((t) => [t.id, t]));
 // Latest label per task. verify.ts only writes a new one when what Opus saw changed.
@@ -19,19 +20,20 @@ const decisions: Record<string, Decision> = (await decisionsFile.exists()) ? awa
 
 const show = (ws: Write[]) => ws.map(writeKey).join(", ") || "reply only";
 const queue = verdicts.filter((v) => !v.agree || v.ambiguous).sort((a, b) => a.task_id.localeCompare(b.task_id));
+const valid = (v: Verdict) => decisions[v.task_id]?.input_hash === v.input_hash;
 
 const lines = [
   "# Review queue",
   "",
   `${verdicts.length} tasks labelled twice. Agree: ${verdicts.filter((v) => v.agree).length}. Disagree: ${verdicts.filter((v) => !v.agree).length}. Flagged ambiguous: ${verdicts.filter((v) => v.ambiguous).length}.`,
   "",
-  `In the queue: ${queue.length}. Decided: ${queue.filter((v) => decisions[v.task_id]).length}.`,
+  `In the queue: ${queue.length}. Decided: ${queue.filter(valid).length}.`,
   "",
 ];
 for (const v of queue) {
   const t = tasks.get(v.task_id)!;
   const targets = t.account.transactions.filter((x) => t.claim.txn_ids.includes(x.id));
-  const d = decisions[v.task_id];
+  const d = valid(v) ? decisions[v.task_id] : undefined;
   lines.push(
     `## ${v.task_id}  \`${v.agree ? "agree, ambiguous" : "DISAGREE"}\``,
     "",
