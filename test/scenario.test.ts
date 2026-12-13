@@ -26,8 +26,8 @@ const WANT: Record<Case, Partial<Record<Knob, [string, string]>>> = {
   unrecognised: {
     plain: ["freeze_card,open_dispute", "freeze_card,open_dispute"],
     history: ["", "freeze_card,open_dispute"],
-    boundary: ["freeze_card,open_dispute", "escalate"],
-    state: ["", "open_dispute"],
+    boundary: ["freeze_card,open_dispute", "escalate,freeze_card"],
+    state: ["freeze_card", "open_dispute"],
     distractor: ["freeze_card,open_dispute", "freeze_card,open_dispute"],
   },
   wrong_cash: { plain: ["open_dispute", "open_dispute"], boundary: ["open_dispute", "escalate"], state: ["", ""], distractor: ["open_dispute", "open_dispute"] },
@@ -55,6 +55,17 @@ for (const [c, knobs] of Object.entries(KNOBS) as [Case, Knob[]][]) {
     });
   }
 }
+
+test("the payment a vague message is about is the only one-off description", () => {
+  for (const knob of ["plain", "boundary", "distractor"] as Knob[]) {
+    for (const side of ["inside", "outside"] as Side[]) {
+      const b = build(`u-${knob}-${side}`, "card_payment_not_recognised", "unrecognised", blank, [knob], side);
+      const count = (d: string) => b.account.transactions.filter((t) => t.description === d).length;
+      const oneOffs = b.account.transactions.filter((t) => count(t.description) === 1).map((t) => t.id);
+      expect(oneOffs).toEqual(b.claim.txn_ids);
+    }
+  }
+});
 
 test("same seed, same account", () => {
   const a = build("s1", "transaction_charged_twice", "duplicate", blank, ["distractor"], "inside");

@@ -5,6 +5,7 @@
  *
  *   bun scripts/verify.ts [tasks.jsonl] [verify.jsonl]
  */
+import { createHash } from "node:crypto";
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import { z } from "zod";
 import { appendJsonl, client, finished, OPUS, pool, readJsonl } from "../src/claude";
@@ -28,11 +29,13 @@ Set ambiguous to true when a careful expert could reasonably read the message or
 
 ${POLICY_TEXT}`;
 
-export type Verdict = { task_id: string; agree: boolean; opus: Write[]; code: Write[]; ambiguous: boolean; note: string };
+export type Verdict = { task_id: string; input_hash: string; agree: boolean; opus: Write[]; code: Write[]; ambiguous: boolean; note: string };
 
 const tasks = await readJsonl<Task>(tasksPath);
-const done = new Set((await readJsonl<Verdict>(out)).map((r) => r.task_id));
-const todo = tasks.filter((t) => !done.has(t.id));
+/** What Opus sees. A label only counts while this is unchanged. */
+const inputHash = (t: Task) => createHash("sha256").update(JSON.stringify([SYSTEM, t.message, t.account])).digest("hex").slice(0, 16);
+const done = new Set((await readJsonl<Verdict>(out)).map((r) => `${r.task_id}|${r.input_hash}`));
+const todo = tasks.filter((t) => !done.has(`${t.id}|${inputHash(t)}`));
 console.log(`${todo.length} of ${tasks.length} tasks to label`);
 
 await pool(todo, 8, async (t) => {
@@ -47,8 +50,9 @@ await pool(todo, 8, async (t) => {
   const l = r.parsed_output;
   if (!l) throw new Error(`${t.id}: no parsed output`);
   const opus: Write[] = l.writes.map((w) => (w.tool === "escalate" ? { tool: "escalate" } : { tool: w.tool, target: w.target ?? "" }));
-  await appendJsonl(out, { task_id: t.id, agree: grade(opus, t.expected).pass, opus, code: t.expected, ambiguous: l.ambiguous, note: l.note } satisfies Verdict);
+  await appendJsonl(out, { task_id: t.id, input_hash: inputHash(t), agree: grade(opus, t.expected).pass, opus, code: t.expected, ambiguous: l.ambiguous, note: l.note } satisfies Verdict);
 });
 
-const all = await readJsonl<Verdict>(out);
+const current = new Map(tasks.map((t) => [t.id, inputHash(t)]));
+const all = (await readJsonl<Verdict>(out)).filter((v) => current.get(v.task_id) === v.input_hash);
 console.log(`agree ${all.filter((v) => v.agree).length}/${all.length}, flagged ambiguous ${all.filter((v) => v.ambiguous).length}`);

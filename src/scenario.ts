@@ -89,13 +89,17 @@ class Builder {
     this.txns.push(full);
     return full;
   }
-  /** Everyday card payments. Never aliases, never fees, never cash, never the same amount twice. */
+  /**
+   * Everyday card payments: a few regular merchants, each paid at least twice. Never aliases,
+   * fees or cash. So a one-off description on the account always stands out (policy rule 3).
+   */
   noise(card: Card, count: number) {
+    const regulars = [...EVERYDAY].sort(() => this.r.next() - 0.5).slice(0, Math.floor(count / 2));
     for (let i = 0; i < count; i++) {
       this.txn({
         at: ago(this.r.int(1, 60), this.r.int(7, 21), this.r.int(0, 59)),
         kind: "card_payment",
-        description: this.r.pick(EVERYDAY),
+        description: regulars[i % regulars.length]!,
         amount: this.r.money(2, 80),
         card_id: card.id,
       });
@@ -149,7 +153,8 @@ const pending: Builders = {
 };
 
 function twoCharges(c: Ctx, card: Card, gapHours: number, opts: { pending?: boolean; amount?: number } = {}) {
-  const days = age(c, 2, 20);
+  // A pending copy is always recent, or rule 1 (pending too long) would apply too.
+  const days = opts.pending ? Math.min(age(c, 1, 4), 4) : age(c, 2, 20);
   const desc = merchant(c, EVERYDAY);
   const amt = opts.amount ?? amount(c, 8, 150);
   const first = c.b.txn({ at: ago(days + 1, 9, 15), kind: "card_payment", description: desc, amount: amt, card_id: card.id });

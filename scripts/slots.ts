@@ -7,6 +7,7 @@
 import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import { z } from "zod";
 import { appendJsonl, client, finished, OPUS, pool, readJsonl } from "../src/claude";
+import { QUESTION_RULE } from "../src/policy";
 import type { Seed, Slots } from "../src/types";
 
 const [seedsPath = "data/seeds.jsonl", out = "data/slots.jsonl"] = process.argv.slice(2);
@@ -21,7 +22,7 @@ const SlotsSchema = z.object({
 
 const SYSTEM = `You read one message a customer sent to their bank's card support, and you write down what it says. Do not guess beyond the words.
 
-- request: "action" if the customer reports something about their own account or card right now (a payment, a fee, a missing refund, a lost card), even when it is phrased as a question ("Why was I charged twice?"). "question" if they ask how something works in general or for a hypothetical ("Are there ATM fees?", "What happens if my card is stolen?").
+- request: "question" or "action". The rule: ${QUESTION_RULE} Anything that is not a question is "action".
 - merchant_descriptor: if the message names a shop or a kind of place, a realistic UK card statement descriptor for it, in capitals ("a restaurant" -> "DISHOOM SHOREDITCH", "Amazon" -> "AMAZON.CO.UK"). Otherwise null.
 - amount: the amount of the payment, fee or cash the message is about, as a number. Otherwise null.
 - days_ago: how many days ago it happened, if the message says ("yesterday" = 1, "last week" = 7, "two weeks" = 14). Otherwise null.
