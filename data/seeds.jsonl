@@ -1,0 +1,360 @@
+{"id":"pending-card-payment-01","intent":"pending_card_payment","case":"pending","text":"I have a pending payment from stuff I bought this morning.","source_split":"test"}
+{"id":"pending-card-payment-02","intent":"pending_card_payment","case":"pending","text":"I have made a card payment but it did not completed still showing as pending. Please tell me when it will be completed.","source_split":"train"}
+{"id":"pending-card-payment-03","intent":"pending_card_payment","case":"pending","text":"My purchases from this morning still have pending payments.","source_split":"train"}
+{"id":"pending-card-payment-04","intent":"pending_card_payment","case":"pending","text":"What is the longest that a payment will show pending?  There is one showing that has been sitting there a few days.","source_split":"train"}
+{"id":"pending-card-payment-05","intent":"pending_card_payment","case":"pending","text":"My payment still hasn't processed!","source_split":"test"}
+{"id":"pending-card-payment-06","intent":"pending_card_payment","case":"pending","text":"Why is my payment pending?","source_split":"test"}
+{"id":"pending-card-payment-07","intent":"pending_card_payment","case":"pending","text":"Why haven't I gotten my payment yet?","source_split":"train"}
+{"id":"pending-card-payment-08","intent":"pending_card_payment","case":"pending","text":"When will my card payment be done pending?","source_split":"test"}
+{"id":"pending-card-payment-09","intent":"pending_card_payment","case":"pending","text":"There is a payment that i made that i noticed has not gone thru yet. Can i ask why?","source_split":"train"}
+{"id":"pending-card-payment-10","intent":"pending_card_payment","case":"pending","text":"I have a payment that is still pending","source_split":"train"}
+{"id":"pending-card-payment-11","intent":"pending_card_payment","case":"pending","text":"I tried to make a payment with my card and it was declined. Why is it pending?","source_split":"train"}
+{"id":"pending-card-payment-12","intent":"pending_card_payment","case":"pending","text":"How long does an item I bought show as pending?","source_split":"test"}
+{"id":"pending-card-payment-13","intent":"pending_card_payment","case":"pending","text":"I have a pending payment in my account that I paid a while back ago and it still hasnt gone through. Why would it show pending for so long?","source_split":"test"}
+{"id":"pending-card-payment-14","intent":"pending_card_payment","case":"pending","text":"Why is it saying I have a pending payment?","source_split":"train"}
+{"id":"pending-card-payment-15","intent":"pending_card_payment","case":"pending","text":"My card payment has been on pending forever. What is the problem? It should have gone through at some time by now.","source_split":"train"}
+{"id":"pending-card-payment-16","intent":"pending_card_payment","case":"pending","text":"It's been a few days since I've tried to pay a seller but the funds aren't going through. What is happening?","source_split":"train"}
+{"id":"pending-card-payment-17","intent":"pending_card_payment","case":"pending","text":"I notice there's a pending payment on my card.","source_split":"train"}
+{"id":"pending-card-payment-18","intent":"pending_card_payment","case":"pending","text":"I have a card payment which shows as pending","source_split":"train"}
+{"id":"pending-card-payment-19","intent":"pending_card_payment","case":"pending","text":"What does it mean if my payment is pending?","source_split":"train"}
+{"id":"pending-card-payment-20","intent":"pending_card_payment","case":"pending","text":"What does pending payment mean?","source_split":"train"}
+{"id":"pending-card-payment-21","intent":"pending_card_payment","case":"pending","text":"There is a payment that has not processed.","source_split":"train"}
+{"id":"pending-card-payment-22","intent":"pending_card_payment","case":"pending","text":"What does a 'pending payment' mean?","source_split":"train"}
+{"id":"pending-card-payment-23","intent":"pending_card_payment","case":"pending","text":"Why has my payment not gone through?","source_split":"test"}
+{"id":"pending-card-payment-24","intent":"pending_card_payment","case":"pending","text":"When will my payment go through?","source_split":"train"}
+{"id":"transaction-charged-twice-01","intent":"transaction_charged_twice","case":"duplicate","text":"I have been overcharged.","source_split":"train"}
+{"id":"transaction-charged-twice-02","intent":"transaction_charged_twice","case":"duplicate","text":"Looks like my card payment was made twice by mistake. I paid at the store earlier which rejected once, second time it worked. App stays at pending for one of the payments. Can you please remove one of them as it's wrong and clearly was declined?","source_split":"train"}
+{"id":"transaction-charged-twice-03","intent":"transaction_charged_twice","case":"duplicate","text":"I think I got charged twice for the same thing","source_split":"train"}
+{"id":"transaction-charged-twice-04","intent":"transaction_charged_twice","case":"duplicate","text":"I think something may have happened that caused a charge to show up twice.","source_split":"test"}
+{"id":"transaction-charged-twice-05","intent":"transaction_charged_twice","case":"duplicate","text":"I have multiple charges on the same transaction.","source_split":"test"}
+{"id":"transaction-charged-twice-06","intent":"transaction_charged_twice","case":"duplicate","text":"I was charged multiple times for one transaction.","source_split":"train"}
+{"id":"transaction-charged-twice-07","intent":"transaction_charged_twice","case":"duplicate","text":"I was charged for the same thing twice","source_split":"train"}
+{"id":"transaction-charged-twice-08","intent":"transaction_charged_twice","case":"duplicate","text":"Looks like my card payment was duplicated after all. I went to pay at the store earlier, got declined once,second time it works. App still stays pending for one of the payments. Can you remove one of them as it's wrong and clearly was declined?","source_split":"train"}
+{"id":"transaction-charged-twice-09","intent":"transaction_charged_twice","case":"duplicate","text":"What do I do if I have been charged twice?","source_split":"train"}
+{"id":"transaction-charged-twice-10","intent":"transaction_charged_twice","case":"duplicate","text":"Duplicate transactions appear on my account","source_split":"train"}
+{"id":"transaction-charged-twice-11","intent":"transaction_charged_twice","case":"duplicate","text":"My card is showing multiple charges for the same items on my recent statement. I was wondering what actions of needed to take to fix this issue","source_split":"train"}
+{"id":"transaction-charged-twice-12","intent":"transaction_charged_twice","case":"duplicate","text":"I got charged twice with a duplicate card. How do I resolve this?","source_split":"train"}
+{"id":"transaction-charged-twice-13","intent":"transaction_charged_twice","case":"duplicate","text":"Hey there, I just went through my most recent credit card payments and I notice the same charge for a restaurant was processed twice. There was only one meal at this place, so I would like one of the charges to be reversed and my money to be put back in the account.","source_split":"train"}
+{"id":"transaction-charged-twice-14","intent":"transaction_charged_twice","case":"duplicate","text":"Why do I have duplicate transactions for one purchase?","source_split":"train"}
+{"id":"transaction-charged-twice-15","intent":"transaction_charged_twice","case":"duplicate","text":"More than one time this week, I have been charged more than once for the same transaction. Please correct the issue and refund the duplicate charges.","source_split":"test"}
+{"id":"transaction-charged-twice-16","intent":"transaction_charged_twice","case":"duplicate","text":"Please tell me why the same transaction is showing up on my account more than once.","source_split":"train"}
+{"id":"transaction-charged-twice-17","intent":"transaction_charged_twice","case":"duplicate","text":"I have noticed that my account was double charged for a couple of items this week. Please review and refund the double charged items back.","source_split":"train"}
+{"id":"transaction-charged-twice-18","intent":"transaction_charged_twice","case":"duplicate","text":"I have a transaction showing up more than once.","source_split":"train"}
+{"id":"transaction-charged-twice-19","intent":"transaction_charged_twice","case":"duplicate","text":"My card got charged twice for the same thing!","source_split":"train"}
+{"id":"transaction-charged-twice-20","intent":"transaction_charged_twice","case":"duplicate","text":"Why does a payment show up twice?","source_split":"train"}
+{"id":"transaction-charged-twice-21","intent":"transaction_charged_twice","case":"duplicate","text":"How do a reverse a duplicated charge?","source_split":"train"}
+{"id":"transaction-charged-twice-22","intent":"transaction_charged_twice","case":"duplicate","text":"I am concerned that I am being doubled charged for several items purchased in the past week.  Please review my statement and correct.","source_split":"train"}
+{"id":"transaction-charged-twice-23","intent":"transaction_charged_twice","case":"duplicate","text":"How can I fix this?  There is a double charge on my account.","source_split":"train"}
+{"id":"transaction-charged-twice-24","intent":"transaction_charged_twice","case":"duplicate","text":"I think there is a mistake.  I am being charged twice.","source_split":"train"}
+{"id":"card-payment-not-recognised-01","intent":"card_payment_not_recognised","case":"unrecognised","text":"There are a few payments in the app that I didn't make! Does someone else have my card?  What should I do?","source_split":"train"}
+{"id":"card-payment-not-recognised-02","intent":"card_payment_not_recognised","case":"unrecognised","text":"There's a payment with my card that I didn't perform. I don't know that name shown.","source_split":"train"}
+{"id":"card-payment-not-recognised-03","intent":"card_payment_not_recognised","case":"unrecognised","text":"I'm not familiar with a card payment.","source_split":"test"}
+{"id":"card-payment-not-recognised-04","intent":"card_payment_not_recognised","case":"unrecognised","text":"I need to know where this charge is coming from?","source_split":"train"}
+{"id":"card-payment-not-recognised-05","intent":"card_payment_not_recognised","case":"unrecognised","text":"I didn't make a payment that shows in my app.","source_split":"train"}
+{"id":"card-payment-not-recognised-06","intent":"card_payment_not_recognised","case":"unrecognised","text":"I have a payment that I didn't make.","source_split":"train"}
+{"id":"card-payment-not-recognised-07","intent":"card_payment_not_recognised","case":"unrecognised","text":"There's a payment in the app I don't recognize.","source_split":"train"}
+{"id":"card-payment-not-recognised-08","intent":"card_payment_not_recognised","case":"unrecognised","text":"I've got charges on my account I did not authorize. Can I get this money back from the last couple of days that it's been coming out? I also need to freeze my card.","source_split":"train"}
+{"id":"card-payment-not-recognised-09","intent":"card_payment_not_recognised","case":"unrecognised","text":"Hi, there is a suspicious payment from my card. I definitely do not know who this is or who could have made this payment.","source_split":"train"}
+{"id":"card-payment-not-recognised-10","intent":"card_payment_not_recognised","case":"unrecognised","text":"There is a payment that is not mine in the App.","source_split":"train"}
+{"id":"card-payment-not-recognised-11","intent":"card_payment_not_recognised","case":"unrecognised","text":"The app is showing a payment I never made.","source_split":"train"}
+{"id":"card-payment-not-recognised-12","intent":"card_payment_not_recognised","case":"unrecognised","text":"how do i dispute a payment I didnt make","source_split":"train"}
+{"id":"card-payment-not-recognised-13","intent":"card_payment_not_recognised","case":"unrecognised","text":"I'm concerned about a payment that has recently been made on my card.  I do not recognize the name that the transaction went to, can you help me?","source_split":"test"}
+{"id":"card-payment-not-recognised-14","intent":"card_payment_not_recognised","case":"unrecognised","text":"There is a card payment that I'm not recognizing.","source_split":"train"}
+{"id":"card-payment-not-recognised-15","intent":"card_payment_not_recognised","case":"unrecognised","text":"Why is this payment on my app","source_split":"train"}
+{"id":"card-payment-not-recognised-16","intent":"card_payment_not_recognised","case":"unrecognised","text":"There is a payment with my card which i definitely did not do.","source_split":"train"}
+{"id":"card-payment-not-recognised-17","intent":"card_payment_not_recognised","case":"unrecognised","text":"There are a couple of payments with my card shown in the app that I really didn't make myself. What's going on with this?","source_split":"train"}
+{"id":"card-payment-not-recognised-18","intent":"card_payment_not_recognised","case":"unrecognised","text":"A strange card payment, I do not recognize it.","source_split":"train"}
+{"id":"card-payment-not-recognised-19","intent":"card_payment_not_recognised","case":"unrecognised","text":"There is a payment on my card that I do not recognize.","source_split":"train"}
+{"id":"card-payment-not-recognised-20","intent":"card_payment_not_recognised","case":"unrecognised","text":"A payment on my statement is wrong.","source_split":"train"}
+{"id":"card-payment-not-recognised-21","intent":"card_payment_not_recognised","case":"unrecognised","text":"my statement contains an unknown payment","source_split":"train"}
+{"id":"card-payment-not-recognised-22","intent":"card_payment_not_recognised","case":"unrecognised","text":"Why do I have a strange payment on my statement?","source_split":"train"}
+{"id":"card-payment-not-recognised-23","intent":"card_payment_not_recognised","case":"unrecognised","text":"I need to figure out who has access to my card there are some payments I didn't make that are showing on the app.  Could you please help?","source_split":"train"}
+{"id":"card-payment-not-recognised-24","intent":"card_payment_not_recognised","case":"unrecognised","text":"There is a card payment I do not recognise.","source_split":"test"}
+{"id":"direct-debit-payment-not-recognised-01","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"I checked my account and see that funds were deducted from a seller I didn't approve of. Can you help me understand?","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-02","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"How do I dispute a direct debit that I didn't do?","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-03","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"how do i get a refund for a direct debit payment i didn't make","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-04","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"I didn't make this direct debit transaction","source_split":"test"}
+{"id":"direct-debit-payment-not-recognised-05","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"There is a payment showing on my app that I didn't do. Will you please cancel this payment and refund my money ?","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-06","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"I see a direct debit transaction in my history that I did not set up.","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-07","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"There's a weird payment showing in my app that I definitely haven't made myself, as I haven't used the card at all that day. Please cancel that and return my money.","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-08","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"I found a charge on my debit that I did not make.","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-09","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"There's a Direct Debit payment in my account that I didn't make","source_split":"test"}
+{"id":"direct-debit-payment-not-recognised-10","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"what is the matter?","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-11","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"What do I do if I find a debit charge that I know I didn't do in my billing statement?","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-12","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"Help!  In the app there is a direct debit that I don't remember.","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-13","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"I just noticed that I supposedly made a payment to a seller a while back. The problem is, I don't recognize the seller. There must be a way to see who it is or track the payment. Can you do that, because I don't remember this transaction?","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-14","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"A couple weeks ago some money was deducted from my account by some seller that I don't remember. I'm pretty sure I didn't do that, but is it possible to trace back who that is just to make sure?","source_split":"test"}
+{"id":"direct-debit-payment-not-recognised-15","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"I don't recognise a Direct Debit payment","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-16","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"How do I dispute a direct debit on my account?","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-17","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"The app shows Direct Debit payments that I didn't make","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-18","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"A direct debit payment that I didn't authorise shows up in my app.","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-19","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"I think I am a victim of fraud.  I noticed there was a charge on my account that I didn't do because I haven't touched my card today.  Can you please reverse the charge and refund my money?","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-20","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"I need a refund on a direct debit that shows in the app because I did not make it.","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-21","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"there is a debit i dont recognize","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-22","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"In the app I see a direct debit that I don't recognize.","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-23","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"What should I do about a direct debit that I did not set up?","source_split":"train"}
+{"id":"direct-debit-payment-not-recognised-24","intent":"direct_debit_payment_not_recognised","case":"unrecognised","text":"How can I dispute a debit transaction?","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-01","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"I didn't get cash from an ATM, but the app says I did","source_split":"test"}
+{"id":"cash-withdrawal-not-recognised-02","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"The app says I made a cash withdrawal that I didn't make","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-03","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"My wallet was just stolen, and they've already used my card! Please help, I can't afford to lose more money!","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-04","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"The app made a mistake and said I made a cash withdrawal.","source_split":"test"}
+{"id":"cash-withdrawal-not-recognised-05","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"I hope you can help me. Someone has stolen my wallet and now I have noticed that they have been taking money from my account.","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-06","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"I am seeing inside the App a some cash withdrawal that is not mine","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-07","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"My wallet got stolen a couple hours ago and now I've seen there already is a withdrawal. Help this is absolutely urgent I don't want to loose more money","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-08","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"I am seeing in the App a some cash withdrawal that I did not do","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-09","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"I believe my card has been compromised as there's a cash withdrawal I don't recognize.","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-10","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"There's a cash withdrawal on my account that I didn't make","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-11","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"Someone else used my card to withdraw cash from an ATM","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-12","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"I see money go out that I didn't withdraw.","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-13","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"I was checking my account when I saw a $500 cash withdraw that I know I didn't do.  I have my card so I don't understand how this happened.  Please help me.","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-14","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"Why would the app show a withdrawal that I did not make?","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-15","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"Why is there a random withdrawal in my app?","source_split":"test"}
+{"id":"cash-withdrawal-not-recognised-16","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"A cash withdrawal that I didn't authorize is shown on my account - can you please cancel my card as soon as possible?","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-17","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"A WD was just made on my account, but it was not me and I still have my card.  What to do?","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-18","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"There are funds in my app that I did not receive.","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-19","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"I see an unauthorized withdraw.","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-20","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"I have a cash withdrawal on my statement that I am unsure of.","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-21","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"Someone has access to my card info.  I still have the card, but someone just withdrew cash.  How do I get this corrected/stopped?!","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-22","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"Somebody made a withdrawal from my account for 500. I have my card so how can this be? Does somebody have a duplicate card or something? Help please.","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-23","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"Cash I did not get showed up in my account","source_split":"train"}
+{"id":"cash-withdrawal-not-recognised-24","intent":"cash_withdrawal_not_recognised","case":"unrecognised","text":"Somebody is taking money out of my account without my approval in another town separate from me. Please place a freeze on my account until I can make it to the bank.","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-01","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"I did not get all the cash at ATM.","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-02","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"Why did I not get my cash back after I withdrew?","source_split":"test"}
+{"id":"wrong-amount-of-cash-received-03","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"When I went to $100, all the machine would give me was $20.","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-04","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"I haven't received my cash yet.","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-05","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"Why did I only get $20 when I asked for $100?","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-06","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"I am at the ATM and tried to withdraw 30 pounds and it only gave me 10 pounds, what do I do?","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-07","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"I wanted to take out $100 but I only got $20.","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-08","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"I selected to withdrawal 30 pounds but only received 10. I'm still standing in front of the ATM. The app shows i took out 30 pounds also. How do i fix this?","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-09","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"Why didn't the ATM give me all my money","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-10","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"How can I request cash back? The ATM just gave me a different amount than what I've been charged though...","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-11","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"The ATM gave me the wrong amount of cash today when I went to withdraw. The app says it was more.","source_split":"test"}
+{"id":"wrong-amount-of-cash-received-12","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"How can I request cash back? The ATM just gave me the wrong amount, the app shows the amount that I've been actually charged though...","source_split":"test"}
+{"id":"wrong-amount-of-cash-received-13","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"The machine only paid me a hundred when I wanted 20","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-14","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"What happens if the ATM gives me the wrong amount of money?","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-15","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"I got less cash than what I specified for through the ATM.","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-16","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"My cash withdrawal was partly declined","source_split":"test"}
+{"id":"wrong-amount-of-cash-received-17","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"Why did I not get the amount of money I requested?","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-18","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"I got some cash at an ATM earlier, but now app is showing that I withdrew more than I did.  Help!","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-19","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"I didn't receive the right amount of cash back","source_split":"test"}
+{"id":"wrong-amount-of-cash-received-20","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"The right amount of cash was not sent to me.","source_split":"test"}
+{"id":"wrong-amount-of-cash-received-21","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"The ATM I'm standing in front of only gave me 10 pounds rather than the 30 pounds I wanted. The app shows I took out 30 pounds also. What do I need to do to fix this?","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-22","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"The wrong amount of cash came out of the ATM today when I went to withdraw. When I looked at the app, it was showing it was much more.","source_split":"test"}
+{"id":"wrong-amount-of-cash-received-23","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"The ATM only gave me 10 pounds when I withdrew 30. What do I do?","source_split":"train"}
+{"id":"wrong-amount-of-cash-received-24","intent":"wrong_amount_of_cash_received","case":"wrong_cash","text":"There was a limited amount of money available at the time of my transaction.","source_split":"train"}
+{"id":"cash-withdrawal-charge-01","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why am I being charged certain fees? I noticed a fee after I withdrew some money for groceries earlier today.","source_split":"train"}
+{"id":"cash-withdrawal-charge-02","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why are fees charged for cash withdrawals? I went to withdraw some money earlier today after shopping. There's a new fee that there.","source_split":"train"}
+{"id":"cash-withdrawal-charge-03","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why are you charging fees on cash withdrawals? I went to withdraw some money earlier today after buying groceries. There's a fee that wasn't there before.","source_split":"train"}
+{"id":"cash-withdrawal-charge-04","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why was there a fee with my cash withdrawal?","source_split":"train"}
+{"id":"cash-withdrawal-charge-05","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why was I charged a fee on a cash withdrawal?","source_split":"train"}
+{"id":"cash-withdrawal-charge-06","intent":"cash_withdrawal_charge","case":"atm_fee","text":"I was charged extra for a withdrawal","source_split":"test"}
+{"id":"cash-withdrawal-charge-07","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Is there a limit on how much I can withdraw from my account without being charged?","source_split":"test"}
+{"id":"cash-withdrawal-charge-08","intent":"cash_withdrawal_charge","case":"atm_fee","text":"I was charged for a cash withdrawal.","source_split":"test"}
+{"id":"cash-withdrawal-charge-09","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Is there a cash withdrawal fee? Because I just got charged?","source_split":"train"}
+{"id":"cash-withdrawal-charge-10","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Using an ATM caused me to incur an additional fee. Why?","source_split":"test"}
+{"id":"cash-withdrawal-charge-11","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why am I being charged extra when I withdrew money?","source_split":"train"}
+{"id":"cash-withdrawal-charge-12","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why did I get a fee from the ATM?","source_split":"train"}
+{"id":"cash-withdrawal-charge-13","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why did you charge me for taking out cash?","source_split":"train"}
+{"id":"cash-withdrawal-charge-14","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why is it I am charged an extra fee when I use the ATM?","source_split":"train"}
+{"id":"cash-withdrawal-charge-15","intent":"cash_withdrawal_charge","case":"atm_fee","text":"How come I got charged extra for withdrawing cash?","source_split":"train"}
+{"id":"cash-withdrawal-charge-16","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why is there now a charge for making cash withdrawals? I wanted some cash after I went to the grocery store, and there's a new fee!","source_split":"train"}
+{"id":"cash-withdrawal-charge-17","intent":"cash_withdrawal_charge","case":"atm_fee","text":"I didn't realize that there were any fees for withdrawing money from my account--this has never happened to me before.  What exactly are the fees?","source_split":"train"}
+{"id":"cash-withdrawal-charge-18","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why are you charging me for ATM withdrawal? It has always been free before.","source_split":"train"}
+{"id":"cash-withdrawal-charge-19","intent":"cash_withdrawal_charge","case":"atm_fee","text":"I was charged a fee with my cash withdrawal that I shouldn't have been charged.","source_split":"train"}
+{"id":"cash-withdrawal-charge-20","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Can you tell me why I was charged to withdraw cash?","source_split":"train"}
+{"id":"cash-withdrawal-charge-21","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why am I being charged for getting cash?","source_split":"train"}
+{"id":"cash-withdrawal-charge-22","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why is there a fee for getting cash?","source_split":"train"}
+{"id":"cash-withdrawal-charge-23","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why am I being charged to make cash withdrawals? I thought they were supposed to be free!","source_split":"train"}
+{"id":"cash-withdrawal-charge-24","intent":"cash_withdrawal_charge","case":"atm_fee","text":"Why was I charged for withdrawing cash?","source_split":"train"}
+{"id":"card-payment-fee-charged-01","intent":"card_payment_fee_charged","case":"fee","text":"I wanted to know why i got an additional fee when i use my card.","source_split":"train"}
+{"id":"card-payment-fee-charged-02","intent":"card_payment_fee_charged","case":"fee","text":"Why does it cost more to pay with my card?","source_split":"train"}
+{"id":"card-payment-fee-charged-03","intent":"card_payment_fee_charged","case":"fee","text":"Why did I get charged more for using my card?","source_split":"train"}
+{"id":"card-payment-fee-charged-04","intent":"card_payment_fee_charged","case":"fee","text":"Why was an extra charge added when I used my card?","source_split":"train"}
+{"id":"card-payment-fee-charged-05","intent":"card_payment_fee_charged","case":"fee","text":"I payed with the card and there was an extra fee?","source_split":"train"}
+{"id":"card-payment-fee-charged-06","intent":"card_payment_fee_charged","case":"fee","text":"Why was I charged an extra fee when using the card?","source_split":"train"}
+{"id":"card-payment-fee-charged-07","intent":"card_payment_fee_charged","case":"fee","text":"What is the extra fee that showed up on my card?","source_split":"train"}
+{"id":"card-payment-fee-charged-08","intent":"card_payment_fee_charged","case":"fee","text":"What is the fee charged with this card payment?","source_split":"test"}
+{"id":"card-payment-fee-charged-09","intent":"card_payment_fee_charged","case":"fee","text":"Why was I charged a fee when I paid with card?","source_split":"test"}
+{"id":"card-payment-fee-charged-10","intent":"card_payment_fee_charged","case":"fee","text":"Let me know when you charge for payments. I just checked the app and saw a fee that I wasn't warned about.","source_split":"train"}
+{"id":"card-payment-fee-charged-11","intent":"card_payment_fee_charged","case":"fee","text":"I paid with card and I was charged a fee","source_split":"train"}
+{"id":"card-payment-fee-charged-12","intent":"card_payment_fee_charged","case":"fee","text":"What is the fee charged for using my card?","source_split":"train"}
+{"id":"card-payment-fee-charged-13","intent":"card_payment_fee_charged","case":"fee","text":"Where can I find out the fee structure for my account? I have been charged fees for some transactions, but not for other ones. I can't find a pattern in these fees.","source_split":"train"}
+{"id":"card-payment-fee-charged-14","intent":"card_payment_fee_charged","case":"fee","text":"Can I check somewhere if there will be a fee on my payment or not? Seems you are charging in some cases, what's the pattern there?","source_split":"test"}
+{"id":"card-payment-fee-charged-15","intent":"card_payment_fee_charged","case":"fee","text":"I have been charged a fee that I didn't know about. Why have you charged me extra for card payments?","source_split":"train"}
+{"id":"card-payment-fee-charged-16","intent":"card_payment_fee_charged","case":"fee","text":"Let me know when you charge extra for payments please. I just checked the app earlier when I saw that there was an additional fee on one of the payments that I wasn't warned about before.","source_split":"train"}
+{"id":"card-payment-fee-charged-17","intent":"card_payment_fee_charged","case":"fee","text":"Can you explain why I was charged extra when I used the card?","source_split":"train"}
+{"id":"card-payment-fee-charged-18","intent":"card_payment_fee_charged","case":"fee","text":"Why am I charged a fee for using my card on some purchases?","source_split":"train"}
+{"id":"card-payment-fee-charged-19","intent":"card_payment_fee_charged","case":"fee","text":"Why was I charged a fee for my card payment?","source_split":"train"}
+{"id":"card-payment-fee-charged-20","intent":"card_payment_fee_charged","case":"fee","text":"There is an unauthorized fee.","source_split":"test"}
+{"id":"card-payment-fee-charged-21","intent":"card_payment_fee_charged","case":"fee","text":"How can I tell if there will be a fee added to my payment or not?","source_split":"train"}
+{"id":"card-payment-fee-charged-22","intent":"card_payment_fee_charged","case":"fee","text":"I would appreciate that someone let me know when there is an extra charge for payments. I was checking the app earlier and saying a charge on one of my payments that was additional that no one made me aware of before.","source_split":"test"}
+{"id":"card-payment-fee-charged-23","intent":"card_payment_fee_charged","case":"fee","text":"My account was charged a fee. When did you start charging extra for card payments?","source_split":"train"}
+{"id":"card-payment-fee-charged-24","intent":"card_payment_fee_charged","case":"fee","text":"I paid with my card and got charged an extra fee, what's up with that?","source_split":"train"}
+{"id":"transfer-fee-charged-01","intent":"transfer_fee_charged","case":"fee","text":"Why is there a charge for my transfer?","source_split":"train"}
+{"id":"transfer-fee-charged-02","intent":"transfer_fee_charged","case":"fee","text":"what is this fee for transfering","source_split":"train"}
+{"id":"transfer-fee-charged-03","intent":"transfer_fee_charged","case":"fee","text":"Is it normal to see a fee for transferring money?","source_split":"train"}
+{"id":"transfer-fee-charged-04","intent":"transfer_fee_charged","case":"fee","text":"Are transfers not free? I didn't know I would be charged for transfers.","source_split":"train"}
+{"id":"transfer-fee-charged-05","intent":"transfer_fee_charged","case":"fee","text":"Why was a fee charged to me for transferring money?","source_split":"train"}
+{"id":"transfer-fee-charged-06","intent":"transfer_fee_charged","case":"fee","text":"I have used this account overseas recently. Has there been an increase in fees that I am unaware of?","source_split":"train"}
+{"id":"transfer-fee-charged-07","intent":"transfer_fee_charged","case":"fee","text":"I noticed that there was an extra charge fee on my account. Could You explain to me why?","source_split":"train"}
+{"id":"transfer-fee-charged-08","intent":"transfer_fee_charged","case":"fee","text":"Next time maybe let people know that buying things from another country costs extra. I used my card to purchase an item from another country and I was charged for the item and also an extra fee it looks like. I wasnt aware of this and I think I should get a refund.","source_split":"train"}
+{"id":"transfer-fee-charged-09","intent":"transfer_fee_charged","case":"fee","text":"Hi,  I have transferred money but beneficiary's account is credited with less amount. Now i have transfer the difference of the amount. I think there is some issue, could you please look into this.","source_split":"train"}
+{"id":"transfer-fee-charged-10","intent":"transfer_fee_charged","case":"fee","text":"Extra charge during transfer","source_split":"train"}
+{"id":"transfer-fee-charged-11","intent":"transfer_fee_charged","case":"fee","text":"I was charge a fee for my transfer, why?","source_split":"test"}
+{"id":"transfer-fee-charged-12","intent":"transfer_fee_charged","case":"fee","text":"Can you explain the transfer fee that I was charged?","source_split":"train"}
+{"id":"transfer-fee-charged-13","intent":"transfer_fee_charged","case":"fee","text":"Why have I been charged a fee for transferring money?","source_split":"train"}
+{"id":"transfer-fee-charged-14","intent":"transfer_fee_charged","case":"fee","text":"I transferred 7,000 to a receiver outside the EU and they received a lesser amount than what I sent, Unfortunately, now I must send an additional transfer to the receiver so that they can receive the full amount I initially sent.  I'm not sure why they received a lesser amount than what I initially sen, but can you please look into this and let me know what happened?","source_split":"train"}
+{"id":"transfer-fee-charged-15","intent":"transfer_fee_charged","case":"fee","text":"I had to pay in order to do a transfer","source_split":"test"}
+{"id":"transfer-fee-charged-16","intent":"transfer_fee_charged","case":"fee","text":"Can you please tell me why I was charged an extra fee on my transfer?","source_split":"train"}
+{"id":"transfer-fee-charged-17","intent":"transfer_fee_charged","case":"fee","text":"I thought transfers were free of charge.  I bought something abroad and got charged a ridiculous fee. How do I get this problem fixed.","source_split":"train"}
+{"id":"transfer-fee-charged-18","intent":"transfer_fee_charged","case":"fee","text":"why is there a fee for the transfer I made?","source_split":"train"}
+{"id":"transfer-fee-charged-19","intent":"transfer_fee_charged","case":"fee","text":"Someone that I had to send money to told me that they didn't receive the full amount I sent them - can you look into this?","source_split":"train"}
+{"id":"transfer-fee-charged-20","intent":"transfer_fee_charged","case":"fee","text":"I purchased some makeup through a site in China, and I was under the impression that when I make transfers there is no fee.  Why am I seeing this fee now?  I am not happy about this at all.","source_split":"test"}
+{"id":"transfer-fee-charged-21","intent":"transfer_fee_charged","case":"fee","text":"I transferred money and was charged and want to know why.","source_split":"test"}
+{"id":"transfer-fee-charged-22","intent":"transfer_fee_charged","case":"fee","text":"Is it right that I've been charged for transferring money?","source_split":"train"}
+{"id":"transfer-fee-charged-23","intent":"transfer_fee_charged","case":"fee","text":"Does it cost anything to buy something from another country? Like is there going to be hidden transfer fees or currency conversion fees?","source_split":"train"}
+{"id":"transfer-fee-charged-24","intent":"transfer_fee_charged","case":"fee","text":"A transfer I sent was received in less than the full amount I originally sent, and now I have to send additional funds to cover the full amount. What happened?","source_split":"train"}
+{"id":"extra-charge-on-statement-01","intent":"extra_charge_on_statement","case":"fee","text":"There's an extra fee on my statement, why is that?","source_split":"train"}
+{"id":"extra-charge-on-statement-02","intent":"extra_charge_on_statement","case":"fee","text":"I have been charged an extra pound!","source_split":"train"}
+{"id":"extra-charge-on-statement-03","intent":"extra_charge_on_statement","case":"fee","text":"Why is there an extra dollar charged to my account?","source_split":"test"}
+{"id":"extra-charge-on-statement-04","intent":"extra_charge_on_statement","case":"fee","text":"I was charged an extra pound.","source_split":"train"}
+{"id":"extra-charge-on-statement-05","intent":"extra_charge_on_statement","case":"fee","text":"Why have I been charged an extra £1?","source_split":"train"}
+{"id":"extra-charge-on-statement-06","intent":"extra_charge_on_statement","case":"fee","text":"Can you please explain to me why there is an extra €1 fee in my statement?","source_split":"train"}
+{"id":"extra-charge-on-statement-07","intent":"extra_charge_on_statement","case":"fee","text":"I need some help figuring out what this strange payment is on my account. It's stays pending and won't go away.","source_split":"train"}
+{"id":"extra-charge-on-statement-08","intent":"extra_charge_on_statement","case":"fee","text":"Why would there be an extra charge on my app?","source_split":"train"}
+{"id":"extra-charge-on-statement-09","intent":"extra_charge_on_statement","case":"fee","text":"What is this €1 fee in my statement?","source_split":"test"}
+{"id":"extra-charge-on-statement-10","intent":"extra_charge_on_statement","case":"fee","text":"What is this extra pound charge for?","source_split":"train"}
+{"id":"extra-charge-on-statement-11","intent":"extra_charge_on_statement","case":"fee","text":"Is there a reason why there is an extra £1 charge on my account?","source_split":"train"}
+{"id":"extra-charge-on-statement-12","intent":"extra_charge_on_statement","case":"fee","text":"I was overcharged one extra pound!","source_split":"train"}
+{"id":"extra-charge-on-statement-13","intent":"extra_charge_on_statement","case":"fee","text":"why is there a service fee on my statement?","source_split":"train"}
+{"id":"extra-charge-on-statement-14","intent":"extra_charge_on_statement","case":"fee","text":"There is a  €1 fee on my account I didn't authorize","source_split":"train"}
+{"id":"extra-charge-on-statement-15","intent":"extra_charge_on_statement","case":"fee","text":"What is this $1 charge on my account?","source_split":"train"}
+{"id":"extra-charge-on-statement-16","intent":"extra_charge_on_statement","case":"fee","text":"I am seeing and extra 1$ charged to my account and wanted to know about it.","source_split":"train"}
+{"id":"extra-charge-on-statement-17","intent":"extra_charge_on_statement","case":"fee","text":"What is this €1 charge?","source_split":"train"}
+{"id":"extra-charge-on-statement-18","intent":"extra_charge_on_statement","case":"fee","text":"I see an extra $1  charge on my statement, why is this?","source_split":"train"}
+{"id":"extra-charge-on-statement-19","intent":"extra_charge_on_statement","case":"fee","text":"There is some odd 1£ charge that appears as pending on my statement. What's that about? Pretty sure I haven't purchased anything for a pound there.","source_split":"train"}
+{"id":"extra-charge-on-statement-20","intent":"extra_charge_on_statement","case":"fee","text":"Can you tell me why I noticed a $1 charge on my statement?","source_split":"test"}
+{"id":"extra-charge-on-statement-21","intent":"extra_charge_on_statement","case":"fee","text":"Hey, I got charged extra for some reason when I purchased an app. Is this a hidden fee or something? I don't think it's very cool.","source_split":"train"}
+{"id":"extra-charge-on-statement-22","intent":"extra_charge_on_statement","case":"fee","text":"Please explain the charge of 1L in error.  I have purchased nothing in this amount.","source_split":"train"}
+{"id":"extra-charge-on-statement-23","intent":"extra_charge_on_statement","case":"fee","text":"What is this random charge of one pound doing on my account?","source_split":"train"}
+{"id":"extra-charge-on-statement-24","intent":"extra_charge_on_statement","case":"fee","text":"There's a €1 fee on my statement, why?","source_split":"train"}
+{"id":"refund-not-showing-up-01","intent":"Refund_not_showing_up","case":"merchant_refund","text":"I'm expecting a refund but it's no where to be seen","source_split":"train"}
+{"id":"refund-not-showing-up-02","intent":"Refund_not_showing_up","case":"merchant_refund","text":"My refund isn't going fast enough.","source_split":"train"}
+{"id":"refund-not-showing-up-03","intent":"Refund_not_showing_up","case":"merchant_refund","text":"Why isn't my refund showing up?","source_split":"train"}
+{"id":"refund-not-showing-up-04","intent":"Refund_not_showing_up","case":"merchant_refund","text":"Please, I need your help as to whether or not you have money for a large refunded purchase I made. I requested it some time ago from the seller, but nothing is showing up.","source_split":"train"}
+{"id":"refund-not-showing-up-05","intent":"Refund_not_showing_up","case":"merchant_refund","text":"I requested a refund directly from the seller but I still don't have it. I just want you to send me my money back. I did what you said to do and I still don't have it.","source_split":"train"}
+{"id":"refund-not-showing-up-06","intent":"Refund_not_showing_up","case":"merchant_refund","text":"Do you have any idea on when I will receive my refund? I got my statement and it was not there.","source_split":"test"}
+{"id":"refund-not-showing-up-07","intent":"Refund_not_showing_up","case":"merchant_refund","text":"There is not a refund in my statement.","source_split":"train"}
+{"id":"refund-not-showing-up-08","intent":"Refund_not_showing_up","case":"merchant_refund","text":"I contacted the seller for a direct refund last week but he still hasn't give me my money. What should I do?","source_split":"train"}
+{"id":"refund-not-showing-up-09","intent":"Refund_not_showing_up","case":"merchant_refund","text":"Is there a reason my refund isn't showing on my statement?","source_split":"train"}
+{"id":"refund-not-showing-up-10","intent":"Refund_not_showing_up","case":"merchant_refund","text":"I keep checking my statements but nothing shows up.I requested a refund a long time ago but seems like it's not submitting my account for some reason. Can you please help me get the money back from the seller for me","source_split":"train"}
+{"id":"refund-not-showing-up-11","intent":"Refund_not_showing_up","case":"merchant_refund","text":"I requested a refund but am unable to see it in my account. Why is that?","source_split":"train"}
+{"id":"refund-not-showing-up-12","intent":"Refund_not_showing_up","case":"merchant_refund","text":"My refund is missing from my statement.","source_split":"test"}
+{"id":"refund-not-showing-up-13","intent":"Refund_not_showing_up","case":"merchant_refund","text":"I am not seeing a refund in my statement.","source_split":"test"}
+{"id":"refund-not-showing-up-14","intent":"Refund_not_showing_up","case":"merchant_refund","text":"A refund for a recent return has not arrived on my card.","source_split":"train"}
+{"id":"refund-not-showing-up-15","intent":"Refund_not_showing_up","case":"merchant_refund","text":"Why is my refund missing from my  statement?","source_split":"test"}
+{"id":"refund-not-showing-up-16","intent":"Refund_not_showing_up","case":"merchant_refund","text":"Where is my refund? it appears to be missing.","source_split":"train"}
+{"id":"refund-not-showing-up-17","intent":"Refund_not_showing_up","case":"merchant_refund","text":"Why is my refund not visible on my statement?","source_split":"train"}
+{"id":"refund-not-showing-up-18","intent":"Refund_not_showing_up","case":"merchant_refund","text":"I was supposed to get a refund but I do not see it on my statement. When is it going to be updated?","source_split":"train"}
+{"id":"refund-not-showing-up-19","intent":"Refund_not_showing_up","case":"merchant_refund","text":"I have not received a refund.","source_split":"train"}
+{"id":"refund-not-showing-up-20","intent":"Refund_not_showing_up","case":"merchant_refund","text":"I can't see my refund in my history.","source_split":"train"}
+{"id":"refund-not-showing-up-21","intent":"Refund_not_showing_up","case":"merchant_refund","text":"when should I receive my refund","source_split":"train"}
+{"id":"refund-not-showing-up-22","intent":"Refund_not_showing_up","case":"merchant_refund","text":"Did my refund go through? It's not on my statement.","source_split":"test"}
+{"id":"refund-not-showing-up-23","intent":"Refund_not_showing_up","case":"merchant_refund","text":"I still don't have a refund.","source_split":"train"}
+{"id":"refund-not-showing-up-24","intent":"Refund_not_showing_up","case":"merchant_refund","text":"I cannot see a refund in my account","source_split":"train"}
+{"id":"lost-or-stolen-card-01","intent":"lost_or_stolen_card","case":"lost_card","text":"Can you help me retrieve my card?","source_split":"train"}
+{"id":"lost-or-stolen-card-02","intent":"lost_or_stolen_card","case":"lost_card","text":"My card is lost!  Please help me!","source_split":"train"}
+{"id":"lost-or-stolen-card-03","intent":"lost_or_stolen_card","case":"lost_card","text":"Are you able to guide me to my card's location?","source_split":"train"}
+{"id":"lost-or-stolen-card-04","intent":"lost_or_stolen_card","case":"lost_card","text":"I thought I left my card at a restaurant, but they claim not to have it and now I don't have any idea where it is. I'm so worried that someone might be using it fraudulently. Is there any way to look into this?","source_split":"train"}
+{"id":"lost-or-stolen-card-05","intent":"lost_or_stolen_card","case":"lost_card","text":"I lost my card. Can you help me?","source_split":"train"}
+{"id":"lost-or-stolen-card-06","intent":"lost_or_stolen_card","case":"lost_card","text":"My card is lost! What can I do?","source_split":"test"}
+{"id":"lost-or-stolen-card-07","intent":"lost_or_stolen_card","case":"lost_card","text":"What is the first step that I should take after my card has been stolen?","source_split":"train"}
+{"id":"lost-or-stolen-card-08","intent":"lost_or_stolen_card","case":"lost_card","text":"Oh no!  I lost my card!  Help!","source_split":"test"}
+{"id":"lost-or-stolen-card-09","intent":"lost_or_stolen_card","case":"lost_card","text":"Help!  I fear that my card was stolen,","source_split":"train"}
+{"id":"lost-or-stolen-card-10","intent":"lost_or_stolen_card","case":"lost_card","text":"What can I do if I lost my card?","source_split":"train"}
+{"id":"lost-or-stolen-card-11","intent":"lost_or_stolen_card","case":"lost_card","text":"I believe my credit card was stolen.","source_split":"test"}
+{"id":"lost-or-stolen-card-12","intent":"lost_or_stolen_card","case":"lost_card","text":"Help.  I have a stolen card!","source_split":"test"}
+{"id":"lost-or-stolen-card-13","intent":"lost_or_stolen_card","case":"lost_card","text":"Help! Someone stole my card!","source_split":"test"}
+{"id":"lost-or-stolen-card-14","intent":"lost_or_stolen_card","case":"lost_card","text":"I seem to have lost my card.","source_split":"train"}
+{"id":"lost-or-stolen-card-15","intent":"lost_or_stolen_card","case":"lost_card","text":"What do I do if my card was stolen.","source_split":"train"}
+{"id":"lost-or-stolen-card-16","intent":"lost_or_stolen_card","case":"lost_card","text":"Is a copy of the police report necessary for completing the report process?","source_split":"test"}
+{"id":"lost-or-stolen-card-17","intent":"lost_or_stolen_card","case":"lost_card","text":"I'm panicking!  I lost my card!  Help!","source_split":"train"}
+{"id":"lost-or-stolen-card-18","intent":"lost_or_stolen_card","case":"lost_card","text":"My card is missing!  Help!","source_split":"train"}
+{"id":"lost-or-stolen-card-19","intent":"lost_or_stolen_card","case":"lost_card","text":"I lost track of my card","source_split":"train"}
+{"id":"lost-or-stolen-card-20","intent":"lost_or_stolen_card","case":"lost_card","text":"I think my card is stolen!","source_split":"train"}
+{"id":"lost-or-stolen-card-21","intent":"lost_or_stolen_card","case":"lost_card","text":"I lost my card, what do I do now?","source_split":"train"}
+{"id":"lost-or-stolen-card-22","intent":"lost_or_stolen_card","case":"lost_card","text":"My card has been lost / stolen","source_split":"train"}
+{"id":"lost-or-stolen-card-23","intent":"lost_or_stolen_card","case":"lost_card","text":"What should I do if I think my card was stolen?","source_split":"train"}
+{"id":"lost-or-stolen-card-24","intent":"lost_or_stolen_card","case":"lost_card","text":"My entire gym bag, including my wallet, was stolen out of my locker today. Everything in my wallet is gone - how do I block the card to make it can't be used?","source_split":"test"}
+{"id":"compromised-card-01","intent":"compromised_card","case":"compromised","text":"What do I do if someone used my card without my permission?","source_split":"train"}
+{"id":"compromised-card-02","intent":"compromised_card","case":"compromised","text":"How can I stop fraud on my account right now?","source_split":"test"}
+{"id":"compromised-card-03","intent":"compromised_card","case":"compromised","text":"I noticed my card was used in a small town that I have never been to. Can you stop the card from being used more?","source_split":"train"}
+{"id":"compromised-card-04","intent":"compromised_card","case":"compromised","text":"I have transactions that I don't recognize - I think someone is using my card.","source_split":"train"}
+{"id":"compromised-card-05","intent":"compromised_card","case":"compromised","text":"I have some transactions on my account I did not make. Can you cancel my card and prevent further use.","source_split":"train"}
+{"id":"compromised-card-06","intent":"compromised_card","case":"compromised","text":"I think someone copied the numbers on my card and is using them.","source_split":"test"}
+{"id":"compromised-card-07","intent":"compromised_card","case":"compromised","text":"What to do if my card has been used without my permission?","source_split":"train"}
+{"id":"compromised-card-08","intent":"compromised_card","case":"compromised","text":"Someone is using my account to do online shopping! Please freeze it asap","source_split":"test"}
+{"id":"compromised-card-09","intent":"compromised_card","case":"compromised","text":"I suspect someone used my card.","source_split":"train"}
+{"id":"compromised-card-10","intent":"compromised_card","case":"compromised","text":"What do I do if I think my card was improperly used?","source_split":"test"}
+{"id":"compromised-card-11","intent":"compromised_card","case":"compromised","text":"Someone must have found my card details as I don't recognize these transactions.","source_split":"train"}
+{"id":"compromised-card-12","intent":"compromised_card","case":"compromised","text":"Someone used my card without my permission.","source_split":"train"}
+{"id":"compromised-card-13","intent":"compromised_card","case":"compromised","text":"am suspicious of my card's security","source_split":"train"}
+{"id":"compromised-card-14","intent":"compromised_card","case":"compromised","text":"I think someone has access to my card numbers that shouldn't.","source_split":"test"}
+{"id":"compromised-card-15","intent":"compromised_card","case":"compromised","text":"It seems someone used my card! There are a few transactions from a small town in the middle of nowhere that I definitely have not made! Please prevent them from using it immediately!","source_split":"test"}
+{"id":"compromised-card-16","intent":"compromised_card","case":"compromised","text":"How do I report possible fraudulent activity on my account?","source_split":"train"}
+{"id":"compromised-card-17","intent":"compromised_card","case":"compromised","text":"Someone is making transactions on my account, I think they took my card information.","source_split":"train"}
+{"id":"compromised-card-18","intent":"compromised_card","case":"compromised","text":"I think someone got my card details and used it because there are transactions i don't recognize. What do I do now?","source_split":"test"}
+{"id":"compromised-card-19","intent":"compromised_card","case":"compromised","text":"I didn't make these transactions. Is someone else using my card?","source_split":"train"}
+{"id":"compromised-card-20","intent":"compromised_card","case":"compromised","text":"There are transactions that I don't recognize. What do I do if I think someone is using my card?","source_split":"train"}
+{"id":"compromised-card-21","intent":"compromised_card","case":"compromised","text":"I think my card has been compromised in some way.","source_split":"train"}
+{"id":"compromised-card-22","intent":"compromised_card","case":"compromised","text":"What do I do if I think someone managed to get my card information?","source_split":"test"}
+{"id":"compromised-card-23","intent":"compromised_card","case":"compromised","text":"I think someone has hacked my card!","source_split":"train"}
+{"id":"compromised-card-24","intent":"compromised_card","case":"compromised","text":"i dont recognise some of these transactions, i think someone has my card details","source_split":"train"}
+{"id":"change-pin-01","intent":"change_pin","case":"out_of_scope","text":"I am in Austria right now. I need to change my PIN ASAP, so can I still do this from here?","source_split":"test"}
+{"id":"change-pin-02","intent":"change_pin","case":"out_of_scope","text":"Can I change my PIN at a nearby ATM when in Spain? I think someone saw my PIN and I need to change it but am on vacation.","source_split":"train"}
+{"id":"change-pin-03","intent":"change_pin","case":"out_of_scope","text":"Can I change my pin at a cash machine?","source_split":"train"}
+{"id":"change-pin-04","intent":"change_pin","case":"out_of_scope","text":"Can I change my PIN in Austria?","source_split":"train"}
+{"id":"exchange-rate-01","intent":"exchange_rate","case":"out_of_scope","text":"Can you tell me your exchange rates?","source_split":"train"}
+{"id":"exchange-rate-02","intent":"exchange_rate","case":"out_of_scope","text":"Please explain your exchange rate policy.","source_split":"train"}
+{"id":"exchange-rate-03","intent":"exchange_rate","case":"out_of_scope","text":"Where did your guys exchange rates come from?","source_split":"test"}
+{"id":"exchange-rate-04","intent":"exchange_rate","case":"out_of_scope","text":"What is the foreign exchange rate you will apply?","source_split":"train"}
+{"id":"card-arrival-01","intent":"card_arrival","case":"out_of_scope","text":"Should I keep waiting for my card to be delivered?","source_split":"train"}
+{"id":"card-arrival-02","intent":"card_arrival","case":"out_of_scope","text":"My card hasn't arrived.","source_split":"train"}
+{"id":"card-arrival-03","intent":"card_arrival","case":"out_of_scope","text":"I would like to track the card you sent to me.","source_split":"train"}
+{"id":"card-arrival-04","intent":"card_arrival","case":"out_of_scope","text":"When will I get my new card?","source_split":"train"}
+{"id":"top-up-limits-01","intent":"top_up_limits","case":"out_of_scope","text":"I would like to know how much I can top-up.","source_split":"train"}
+{"id":"top-up-limits-02","intent":"top_up_limits","case":"out_of_scope","text":"Tell me about the limit for top ups.","source_split":"train"}
+{"id":"top-up-limits-03","intent":"top_up_limits","case":"out_of_scope","text":"Is there any amount in which I would get cut off from topping up?","source_split":"train"}
+{"id":"top-up-limits-04","intent":"top_up_limits","case":"out_of_scope","text":"Will you set a limit to my top-up?","source_split":"train"}
+{"id":"age-limit-01","intent":"age_limit","case":"out_of_scope","text":"Is there a certain age I need to be?","source_split":"train"}
+{"id":"age-limit-02","intent":"age_limit","case":"out_of_scope","text":"How do I set up an account for my children?","source_split":"train"}
+{"id":"age-limit-03","intent":"age_limit","case":"out_of_scope","text":"What is needed for my daughter to open an account?","source_split":"train"}
+{"id":"age-limit-04","intent":"age_limit","case":"out_of_scope","text":"Can my children have their own account?","source_split":"test"}
+{"id":"apple-pay-or-google-pay-01","intent":"apple_pay_or_google_pay","case":"out_of_scope","text":"My top up is not working in Apple Pay.","source_split":"test"}
+{"id":"apple-pay-or-google-pay-02","intent":"apple_pay_or_google_pay","case":"out_of_scope","text":"Google Pay won't let me top up.","source_split":"train"}
+{"id":"apple-pay-or-google-pay-03","intent":"apple_pay_or_google_pay","case":"out_of_scope","text":"Can I pay for my gas using my Apple watch?","source_split":"train"}
+{"id":"apple-pay-or-google-pay-04","intent":"apple_pay_or_google_pay","case":"out_of_scope","text":"My American Express is in my Apple Pay and the top up is failing, why?","source_split":"test"}
+{"id":"country-support-01","intent":"country_support","case":"out_of_scope","text":"Where in the European Union can I get a card?","source_split":"train"}
+{"id":"country-support-02","intent":"country_support","case":"out_of_scope","text":"Which countries do you currently support?","source_split":"train"}
+{"id":"country-support-03","intent":"country_support","case":"out_of_scope","text":"What countries are you issuing cards for?","source_split":"train"}
+{"id":"country-support-04","intent":"country_support","case":"out_of_scope","text":"can I use it in any country?","source_split":"train"}
+{"id":"edit-personal-details-01","intent":"edit_personal_details","case":"out_of_scope","text":"I am looking to change my adress.","source_split":"train"}
+{"id":"edit-personal-details-02","intent":"edit_personal_details","case":"out_of_scope","text":"How can I update my personal information after moving?","source_split":"train"}
+{"id":"edit-personal-details-03","intent":"edit_personal_details","case":"out_of_scope","text":"I need to update my personal details","source_split":"test"}
+{"id":"edit-personal-details-04","intent":"edit_personal_details","case":"out_of_scope","text":"I need to update my phone number.","source_split":"train"}
+{"id":"getting-spare-card-01","intent":"getting_spare_card","case":"out_of_scope","text":"Do you charge for sending out more cards?","source_split":"train"}
+{"id":"getting-spare-card-02","intent":"getting_spare_card","case":"out_of_scope","text":"I want to get few more physical cards","source_split":"train"}
+{"id":"getting-spare-card-03","intent":"getting_spare_card","case":"out_of_scope","text":"How many active cards can I have?","source_split":"train"}
+{"id":"getting-spare-card-04","intent":"getting_spare_card","case":"out_of_scope","text":"Where do I request another card?","source_split":"test"}
+{"id":"visa-or-mastercard-01","intent":"visa_or_mastercard","case":"out_of_scope","text":"I have a Visa and Mastercard, can I use these?","source_split":"train"}
+{"id":"visa-or-mastercard-02","intent":"visa_or_mastercard","case":"out_of_scope","text":"I would like to know if you use Visa or Mastercard.","source_split":"train"}
+{"id":"visa-or-mastercard-03","intent":"visa_or_mastercard","case":"out_of_scope","text":"How do I get selected for a visa card?","source_split":"train"}
+{"id":"visa-or-mastercard-04","intent":"visa_or_mastercard","case":"out_of_scope","text":"Can I choose whether I receive a Visa or a Mastercard card?","source_split":"train"}
+{"id":"receiving-money-01","intent":"receiving_money","case":"out_of_scope","text":"Is it possible for me to get money out in a different currency?","source_split":"test"}
+{"id":"receiving-money-02","intent":"receiving_money","case":"out_of_scope","text":"How can people transfer money to me?","source_split":"train"}
+{"id":"receiving-money-03","intent":"receiving_money","case":"out_of_scope","text":"What will I need to configure if my salary is in GBP?","source_split":"train"}
+{"id":"receiving-money-04","intent":"receiving_money","case":"out_of_scope","text":"How would my friend be able to send me money?","source_split":"train"}
+{"id":"atm-support-01","intent":"atm_support","case":"out_of_scope","text":"From where can I withdraw?","source_split":"test"}
+{"id":"atm-support-02","intent":"atm_support","case":"out_of_scope","text":"Which ATMs am I allowed to get money from?","source_split":"train"}
+{"id":"atm-support-03","intent":"atm_support","case":"out_of_scope","text":"Do I have to use bank approved ATM's","source_split":"train"}
+{"id":"atm-support-04","intent":"atm_support","case":"out_of_scope","text":"Which ATM's will accept my card?","source_split":"test"}
