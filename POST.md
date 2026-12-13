@@ -55,9 +55,9 @@ A **regression eval** asks: *does the agent still do what we rely on?* It should
 | | Capability | Regression |
 | --- | --- | --- |
 | Starts at | Low | Near 100% |
-| A failure means | Not there yet | Do not merge |
+| A failure means | Not there yet | Investigate a behaviour you rely on |
 | You watch | The pass rate going up | Any single failure |
-| Blocks a release | No | Yes |
+| Blocks a release | No | Yes, for required behaviours |
 
 Report the scores separately. Suppose two suites have 100 tasks each. Capability goes from 40 to 60 passing tasks, while regression slips from 100 to 99. The combined score rises from 70% to 79.5% even though a behaviour users rely on just broke.
 
@@ -90,6 +90,8 @@ That second line is brutal:
 | 75% | 42% | 24% | 6% |
 
 A task with a 90% chance of passing per trial has about a 41% chance of failing at least once in five independent trials. To report either metric across a suite, score it separately on each task and average those task scores.
+
+Passing five trials shows that the agent passed those five attempts. Report how many tasks you ran and how many trials you ran per task alongside the score so readers can judge how much evidence it represents.
 
 Which one you use depends on the job:
 
@@ -151,7 +153,7 @@ You have a labelled dataset. Now split it, *before* you start improving anything
 
 | Split | Job | Rule |
 | --- | --- | --- |
-| **Regression** | The floor | Runs on every change. Any failure blocks |
+| **Regression** | The floor | Runs on every change. Failures in required behaviours block release |
 | **Capability dev** | The hill | You read these failures and tune against them |
 | **Capability held-out** | The honest check | Run it before you ship. Never read it while climbing |
 
@@ -174,7 +176,7 @@ The rules that keep it honest:
 - **One change at a time.** Change the prompt *and* the model together, and you won't know which one helped.
 - **Start from transcripts, not scores.** "Pass rate went down 4%" tells you nothing. "It refunds the fee even when it already got one this year" tells you what to fix.
 - **Not only the prompt.** Tool descriptions, the tool schema, the model, the effort level. All of them are changes.
-- **Hill up AND floor intact.** A change that climbs the hill and cracks the floor gets reverted.
+- **Hill up AND floor intact.** If a change improves capability but breaks a required behaviour, fix the regression or revert the change.
 
 ## 7. Why the held-out set exists
 
@@ -204,9 +206,11 @@ Put it all together, and a release decision is short:
 
 ![The release gate](diagrams/10-release-gate.png)
 
-- **The floor decides.** Every regression task, every trial. One failure blocks.
+- **The floor decides.** For behaviours you require on every run, such as getting approval before issuing a refund, one valid failure blocks the release.
 - **The hill informs.** Capability scores go in the report. They show the trend. They never block on their own.
 - **Track tokens, latency and invalid trials.** Rerun trials invalidated by a harness or infrastructure failure. Grade refusals and runs that hit the agent’s own time or step budget against the task’s success criteria.
+
+Compare the release candidate with the version you’re shipping today. Use the same tasks, graders and number of trials. When a regression task fails, read the transcript and record the result. If the baseline also fails, investigate whether the behaviour was already unreliable or the eval is unstable.
 
 ## 10. Evals are not the whole picture
 
@@ -230,7 +234,7 @@ An agent eval is two questions, kept apart.
 
 *Can it do this yet?* That's the hill. It starts low, it climbs, and you learn from every failure on it.
 
-*Does it still do what we rely on?* That's the floor. It sits near 100%, and one failure stops the release.
+*Does it still do what we rely on?* That's the floor. A failure in a required behaviour stops the release.
 
 Everything else (trials, pass^k, graders, two experts, held-out sets, graduation) is there to make sure those two numbers tell the truth.
 
