@@ -124,10 +124,10 @@ Two pockets, never mixed:
 
 | Pocket | Runs | How |
 | --- | --- | --- |
-| **API credits** | Only the agent under test: Haiku 5.5. ~290 tasks × 5 trials × 2 prompts ≈ 2,900 trials | `src/api.ts`, via `ant auth login` |
-| **Claude subscription** | Every dataset helper: slots, blind labels | `src/claude-cli.ts`, headless `claude -p` |
+| **Claude subscription** | Every dataset helper (slots, blind labels) on Opus 5.5, and the agent under test on Haiku 5.5 | Headless `claude -p`. Helpers: `src/claude-cli.ts`. Agent: `src/agent.ts` runner `subscription`, tools served by `src/bank-mcp.ts` |
+| **API credits** | Optional: the same agent on the Messages API | `src/agent.ts` runner `api`, via `ant auth login` |
 
-The proof runs get the credits. Building the dataset never touches them.
+Both runners share one tool list, one system prompt and one set of tool rules (`src/tools.ts`). Each runner writes its own results file, so two harnesses never mix in one number. Every trial records the model that actually answered.
 
 ---
 

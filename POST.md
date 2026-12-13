@@ -276,7 +276,7 @@ And the loop closes: every new failure from those layers becomes a new task. Rea
 
 Every 🔬 box runs on one agent, built for this guide.
 
-A card support agent for a small bank, on Claude Haiku 5.5. It reads a customer message and the account, then refunds, disputes, freezes a card, escalates or replies. The tasks come from 360 real customer messages in the [Banking77](https://huggingface.co/datasets/PolyAI/banking77) dataset. Each account is built by code to fit its message, and every label comes from the policy written as code. A blind Opus 5.5 labels every task a second time, and I review every disagreement.
+A card support agent for a small bank, on Claude Haiku 5.5, run headless through Claude Code with its tools served by a small MCP server. It reads a customer message and the account, then refunds, disputes, freezes a card, escalates or replies. The tasks come from 360 real customer messages in the [Banking77](https://huggingface.co/datasets/PolyAI/banking77) dataset. Each account is built by code to fit its message, and every label comes from the policy written as code. A blind Opus 5.5 labels every task a second time, and I review every disagreement.
 
 How the dataset is built, and why, is in [DATASET.md](DATASET.md).
 

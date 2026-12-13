@@ -11,9 +11,9 @@
  *   bun scripts/split.ts
  */
 import { createHash } from "node:crypto";
-import { AGENT_MODEL } from "../src/api";
 import { readJsonl } from "../src/io";
 import type { Task } from "../src/types";
+import { calibrationFile } from "../src/agent";
 import type { Trial } from "./calibrate";
 import type { Decision } from "./review";
 import type { Verdict } from "./verify";
@@ -23,7 +23,7 @@ const HELDOUT_SHARE = 0.4;
 
 const tasks = await readJsonl<Task>("data/tasks.jsonl");
 const decisions: Record<string, Decision> = await Bun.file("data/decisions.json").json();
-const haiku = await readJsonl<Trial>(`data/calibration/${AGENT_MODEL}-medium.jsonl`);
+const haiku = await readJsonl<Trial>(calibrationFile("subscription", "medium"));
 const verdicts = new Map((await readJsonl<Verdict>("data/verify.jsonl")).map((v) => [v.task_id, v]));
 
 const undecided = [...verdicts.values()].filter((v) => (!v.agree || v.ambiguous) && !decisions[v.task_id]);
