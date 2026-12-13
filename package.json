@@ -7,10 +7,16 @@
   "scripts": {
     "test": "bun test",
     "typecheck": "tsc",
-    "check": "bun run typecheck && bun test"
+    "check": "bun run typecheck && bun test",
+    "seeds": "bun scripts/seeds.ts",
+    "slots": "bun scripts/slots.ts",
+    "build": "bun scripts/build.ts",
+    "verify": "bun scripts/verify.ts",
+    "calibrate": "bun scripts/calibrate.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.20.0"
+    "@anthropic-ai/sdk": "^1.20.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/bun": "^1.4.5",
